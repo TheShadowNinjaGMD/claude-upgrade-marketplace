@@ -1,0 +1,8 @@
+{
+  "name": "onboarding-design",
+  "version": "1.0.0",
+  "description": "Design the first-run experience \u2014 activation path, progressive disclosure, and time to first value. Use for a user's very first session. For the mechanics of the signup form itself, use `form-design`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

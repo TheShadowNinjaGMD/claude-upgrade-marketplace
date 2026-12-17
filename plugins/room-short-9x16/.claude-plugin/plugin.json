@@ -1,0 +1,8 @@
+{
+  "name": "room-short-9x16",
+  "version": "1.0.0",
+  "description": "Make a 60-second 9:16 short from a finished long video, set in the creator's own 3D room. About 60% is the product demo playing on their real devices, rendered in Blender on a rented GPU (RunPod, Cycles), and about 40% i",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

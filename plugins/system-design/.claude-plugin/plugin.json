@@ -1,0 +1,8 @@
+{
+  "name": "system-design",
+  "version": "1.0.0",
+  "description": "Design systems, services, and architectures. Trigger with \"design a system for\", \"how should we architect\", \"system design for\", \"what's the right architecture for\", or when the user needs help with API design, data mode",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

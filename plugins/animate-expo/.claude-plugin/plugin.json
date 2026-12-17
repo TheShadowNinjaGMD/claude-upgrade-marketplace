@@ -1,0 +1,8 @@
+{
+  "name": "animate-expo",
+  "version": "1.0.0",
+  "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right \u2014 should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

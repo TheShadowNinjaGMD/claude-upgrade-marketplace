@@ -1,0 +1,8 @@
+{
+  "name": "swiftdata-architecture",
+  "version": "1.0.0",
+  "description": "Deep dive into SwiftData design patterns and best practices. Covers schema design, query patterns, repository pattern, and performance optimization. Use when designing data models or improving SwiftData usage.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

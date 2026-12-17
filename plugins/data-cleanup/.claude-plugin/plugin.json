@@ -1,0 +1,8 @@
+{
+  "name": "data-cleanup",
+  "version": "1.0.0",
+  "description": "Clean and standardize messy tabular data (CSV, spreadsheet paste, system exports) into an analysis-ready dataset \u2014 consistent dates and names, typed columns, duplicates identified, missing values handled explicitly. Use ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

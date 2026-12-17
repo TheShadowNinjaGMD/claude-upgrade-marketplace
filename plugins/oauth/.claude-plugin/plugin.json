@@ -1,0 +1,8 @@
+{
+  "name": "oauth",
+  "version": "1.0.0",
+  "description": "Reference skill for Zoom authentication. Use after routing to an auth workflow when choosing app credentials, grant types, scopes, token refresh behavior, or debugging Zoom OAuth failures.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

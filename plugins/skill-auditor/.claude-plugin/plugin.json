@@ -1,0 +1,8 @@
+{
+  "name": "skill-auditor",
+  "version": "1.0.0",
+  "description": "Audits skills in this repo for consistency, API drift, and structural gaps. Produces a prioritized report grouped by severity (Critical/High/Medium/Low). Use when asked to \"audit skills\", \"check the skill repo for drift\"",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

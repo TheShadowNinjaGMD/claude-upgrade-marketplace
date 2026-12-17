@@ -1,0 +1,8 @@
+{
+  "name": "competition-graphql-rpc-drift",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for GraphQL schemas, persisted queries, RPC manifests, generated clients, OpenAPI drift, hidden operations, and contract-to-handler mismatches.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

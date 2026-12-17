@@ -1,0 +1,8 @@
+{
+  "name": "von-restorff-effect",
+  "version": "1.0.0",
+  "description": "Apply the Von Restorff Effect \u2014 the element that differs from its neighbours is the one remembered. Use when a single action must dominate. For overall ordering rather than single-element emphasis, use `visual-hierarchy`",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

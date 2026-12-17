@@ -1,0 +1,8 @@
+{
+  "name": "design-glass-game-hud",
+  "version": "1.0.0",
+  "description": "Design translucent toolbars, anchored inspectors and upgrade menus over moving 3D gameplay. Use when controls need to feel like glass while labels, focus and the action underneath stay readable.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

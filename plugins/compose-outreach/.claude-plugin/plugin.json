@@ -1,0 +1,8 @@
+{
+  "name": "compose-outreach",
+  "version": "1.0.0",
+  "description": "Generate personalized outreach messages using Common Room signals, and enroll the contact in a sequence when the seller wants to send. Triggers on 'draft outreach to [person]', 'write an email to [name]', 'compose a mess",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

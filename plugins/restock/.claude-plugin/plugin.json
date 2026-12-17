@@ -1,0 +1,8 @@
+{
+  "name": "restock",
+  "version": "1.0.0",
+  "description": "Turns what is actually selling into a reorder decision and gets it all the way into the books \u2014 computes sales velocity and conservative stockout dates per item, sizes the reorder, drafts the purchase order and the vendo",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

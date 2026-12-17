@@ -1,0 +1,8 @@
+{
+  "name": "competition-agent-cloud",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for AI-agent, prompt-injection, MCP or toolchain, cloud, container, CI/CD, and supply-chain challenges. Use when the user asks to analyze promp",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

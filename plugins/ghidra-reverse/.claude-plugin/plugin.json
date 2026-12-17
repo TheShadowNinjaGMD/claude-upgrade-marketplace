@@ -1,0 +1,8 @@
+{
+  "name": "ghidra-reverse",
+  "version": "1.0.0",
+  "description": "Use for free/open reverse engineering with Ghidra (headless or GUI), including decompile, cross-refs, and optional Ghidra MCP workflows when IDA is unavailable.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

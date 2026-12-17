@@ -1,0 +1,8 @@
+{
+  "name": "contact-research",
+  "version": "1.0.0",
+  "description": "Research a specific person using Common Room data, including people not yet in your workspace. Triggers on 'who is [name]', 'look up [email]', 'research [contact]', 'is [name] a warm lead', 'what does [email] do', or any",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

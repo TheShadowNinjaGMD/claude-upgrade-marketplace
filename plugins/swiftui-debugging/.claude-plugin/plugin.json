@@ -1,0 +1,8 @@
+{
+  "name": "swiftui-debugging",
+  "version": "1.0.0",
+  "description": "Diagnose SwiftUI performance issues including unnecessary re-renders, view identity problems, and slow body evaluations. Use when SwiftUI views are slow, janky, or re-rendering too often.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

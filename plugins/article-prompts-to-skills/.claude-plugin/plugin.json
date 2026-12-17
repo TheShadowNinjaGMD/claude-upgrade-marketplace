@@ -1,0 +1,8 @@
+{
+  "name": "article-prompts-to-skills",
+  "version": "1.0.0",
+  "description": "Convert an article, tutorial, or prompt pack into focused reusable AgentSkills, one independent capability per skill, with portable instructions, example prompts, working demos, preview screenshots, validation, gallery u",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

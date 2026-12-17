@@ -1,0 +1,8 @@
+{
+  "name": "diary-study-plan",
+  "version": "1.0.0",
+  "description": "Design a diary study \u2014 prompts, cadence, duration, participant criteria, and analysis frame. Use when behaviour unfolds over days or weeks. For a single-session study, use `usability-test-plan`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

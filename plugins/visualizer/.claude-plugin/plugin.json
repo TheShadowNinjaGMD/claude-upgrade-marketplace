@@ -1,0 +1,8 @@
+{
+  "name": "visualizer",
+  "version": "1.0.0",
+  "description": "Build interactive explanations, diagrams, data explorers, simulations, React Three Fiber / Three.js shader scenes and editable visualization videos (music teasers with hit/gap motifs, mixed-media collage, lyric-UI cadenc",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

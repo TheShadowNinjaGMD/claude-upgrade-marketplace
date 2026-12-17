@@ -1,0 +1,8 @@
+{
+  "name": "scroll-scrubbed-visual-sequence",
+  "version": "1.0.0",
+  "description": "Build reversible scroll-controlled visual transformations with a pinned or sticky stage, normalized progress, and video, image-sequence, canvas, SVG, or DOM renderers. Use for hero transformations, product assembly, inte",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

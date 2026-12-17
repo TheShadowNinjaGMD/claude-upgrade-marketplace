@@ -1,0 +1,8 @@
+{
+  "name": "product-color-match",
+  "version": "1.0.0",
+  "description": "Match the color of a product photo to a user-approved reference, preview localized corrections, and process a confirmed group of product images while protecting product details and backgrounds. Use for \u5546\u54c1\u989c\u8272\u5bf9\u9f50\u3001\u5546\u54c1\u56fe\u8272\u5dee\u7edf\u4e00\u3001\u5546\u54c1\u53c2",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

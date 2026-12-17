@@ -1,0 +1,8 @@
+{
+  "name": "generators",
+  "version": "1.0.0",
+  "description": "Code generator skills that produce production-ready Swift code for common app components. Use when user wants to add logging, analytics, onboarding, review prompts, networking, authentication, paywalls, settings, persist",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

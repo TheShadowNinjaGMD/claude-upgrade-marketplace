@@ -1,0 +1,8 @@
+{
+  "name": "pagination",
+  "version": "1.0.0",
+  "description": "Generates pagination infrastructure with offset or cursor-based patterns, infinite scroll, and search support. Use when user wants to add paginated lists, infinite scrolling, or load-more functionality.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

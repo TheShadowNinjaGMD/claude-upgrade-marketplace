@@ -1,0 +1,8 @@
+{
+  "name": "animatedwebs-style",
+  "version": "1.0.0",
+  "description": "Give a project a coherent, premium visual style from AnimatedWebs design systems, covering colour tokens, type scale, radius and buttons, exported as DESIGN.md, a Tailwind theme or CSS variables. Use when the user asks f",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

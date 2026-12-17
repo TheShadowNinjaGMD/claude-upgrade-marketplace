@@ -1,0 +1,8 @@
+{
+  "name": "animate-ink-landscapes",
+  "version": "1.0.0",
+  "description": "Reveal a landscape drawing in irregular brush passes on scroll, then settle into the finished wash. Use for illustrated hero and footer backgrounds.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

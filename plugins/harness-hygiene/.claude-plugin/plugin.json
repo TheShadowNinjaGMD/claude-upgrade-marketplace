@@ -1,0 +1,8 @@
+{
+  "name": "harness-hygiene",
+  "version": "1.0.0",
+  "description": "Audit installed skills, plugins and MCP servers for context cost on every prompt; propose a per-project keep-list and apply only owner-approved enablement changes. Use when the harness feels crowded, skill selection dilu",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

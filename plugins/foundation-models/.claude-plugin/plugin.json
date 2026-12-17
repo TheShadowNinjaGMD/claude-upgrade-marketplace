@@ -1,0 +1,8 @@
+{
+  "name": "foundation-models",
+  "version": "1.0.0",
+  "description": "On-device LLM integration using Apple's Foundation Models framework. Use when implementing AI text generation, structured output, or tool calling.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

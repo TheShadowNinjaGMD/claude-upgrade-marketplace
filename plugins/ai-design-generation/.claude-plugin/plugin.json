@@ -1,0 +1,8 @@
+{
+  "name": "ai-design-generation",
+  "version": "1.0.0",
+  "description": "Produce visual assets from AI image and UI models through MCP \u2014 Stitch screens, Fal.ai (Imagen, FLUX, Veo), Recraft V3 vectors, GPT-Image and Figma file access \u2014 with prompt patterns and quality scoring. Use when renderi",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "data-export",
+  "version": "1.0.0",
+  "description": "Generates data export/import infrastructure for JSON, CSV, PDF formats with GDPR data portability, share sheet integration, and file import. Use when user wants data export functionality, CSV/JSON/PDF export, GDPR compli",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "data-flow",
+  "version": "1.0.0",
+  "description": "SwiftUI's actual mental model \u2014 view identity, lifetime, and dependencies (the Demystify canon), state ownership decision rules, Observation's per-property tracking, body-performance discipline, and the main-actor concur",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

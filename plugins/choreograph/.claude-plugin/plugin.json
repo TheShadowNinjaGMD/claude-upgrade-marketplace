@@ -1,0 +1,8 @@
+{
+  "name": "choreograph",
+  "version": "1.0.0",
+  "description": "Coordinate several elements that animate together \u2014 decide what moves, in what order, how much they overlap, and what stays still \u2014 so a group reads as one intentional motion instead of a pile of separate animations. Use",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

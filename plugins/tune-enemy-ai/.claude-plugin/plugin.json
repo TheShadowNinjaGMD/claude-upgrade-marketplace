@@ -1,0 +1,8 @@
+{
+  "name": "tune-enemy-ai",
+  "version": "1.0.0",
+  "description": "Build, debug, balance, or test combat enemy AI for playable action games. Use for aggro, target selection, navigation, spacing, attack choices, telegraphs, retreats, boss behavior, behavior-state machines, and determinis",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

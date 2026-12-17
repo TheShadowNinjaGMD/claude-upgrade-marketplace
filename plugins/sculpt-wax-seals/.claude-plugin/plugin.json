@@ -1,0 +1,8 @@
+{
+  "name": "sculpt-wax-seals",
+  "version": "1.0.0",
+  "description": "Make a floating, hand-pressed wax logo in Three.js with an incised mark, rolled edges, subtle morphs and thickness-dependent sunlight. Use when a hero emblem needs to hold up under orbit and changing light.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

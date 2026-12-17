@@ -1,0 +1,8 @@
+{
+  "name": "go-rust-reverse",
+  "version": "1.0.0",
+  "description": "Use for reverse engineering stripped Go and Rust binaries including runtime recognition, pclntab/moduel data recovery, panic strings, and idiomatic decompilation recovery.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

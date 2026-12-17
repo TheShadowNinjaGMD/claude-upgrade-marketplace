@@ -1,0 +1,8 @@
+{
+  "name": "competition-browser-persistence",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for browser cookies, localStorage, sessionStorage, IndexedDB, Cache Storage, service workers, offline caches, and client-side session persisten",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

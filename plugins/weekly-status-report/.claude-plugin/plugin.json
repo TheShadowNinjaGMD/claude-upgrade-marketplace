@@ -1,0 +1,8 @@
+{
+  "name": "weekly-status-report",
+  "version": "1.0.0",
+  "description": "Turn scattered weekly updates (notes, emails, task exports, meeting notes) into a structured status report with highlights, progress, severity-rated blockers, and next-week priorities. Use when the user says \"write my st",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

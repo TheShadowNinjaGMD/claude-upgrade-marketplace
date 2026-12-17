@@ -1,0 +1,8 @@
+{
+  "name": "test-data-factory",
+  "version": "1.0.0",
+  "description": "Generate test fixture factories for your models. Builder pattern and static factories for zero-boilerplate test data. Use when tests need sample data setup.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

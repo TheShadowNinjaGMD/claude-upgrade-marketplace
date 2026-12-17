@@ -1,0 +1,8 @@
+{
+  "name": "photo-roast-critique",
+  "version": "1.0.0",
+  "description": "\u70c2\u7247\u5ba1\u5224\u5b98: generate sharp, internet-native Chinese critiques of photography works with practical improvement advice. Use when the user sends a standalone image that appears to be a photograph or photography work, sends or re",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

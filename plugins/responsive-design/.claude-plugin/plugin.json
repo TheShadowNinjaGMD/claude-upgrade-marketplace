@@ -1,0 +1,8 @@
+{
+  "name": "responsive-design",
+  "version": "1.0.0",
+  "description": "Design layouts and interactions that adapt across screen sizes and input methods. Use when one design must serve many viewports. For the underlying column grid use `layout-grid`; for OS-specific patterns use `platform-co",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

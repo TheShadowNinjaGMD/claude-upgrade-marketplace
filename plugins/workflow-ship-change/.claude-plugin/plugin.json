@@ -1,0 +1,8 @@
+{
+  "name": "workflow-ship-change",
+  "version": "1.0.0",
+  "description": "Ship every change the way the user requires, with the guardrails. Take screenshots of the start, the key moment and the result; give the change its own changelog version with pictures; verify with tests; commit only your",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

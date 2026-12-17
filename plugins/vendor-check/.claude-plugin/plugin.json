@@ -1,0 +1,8 @@
+{
+  "name": "vendor-check",
+  "version": "1.0.0",
+  "description": "Check the status of existing agreements with a vendor across all connected systems \u2014 CLM, CRM, email, and document storage \u2014 with gap analysis and upcoming deadlines. Use when onboarding or renewing a vendor, when you ne",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

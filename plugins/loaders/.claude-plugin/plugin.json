@@ -1,0 +1,8 @@
+{
+  "name": "loaders",
+  "version": "1.0.0",
+  "description": "Chooses loaders by duration \u2014 none under 100ms, inline to 1s, skeletons beyond. Use when adding spinners, skeletons, async fetches, or fixing flicker.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

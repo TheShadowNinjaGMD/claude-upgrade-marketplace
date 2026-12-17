@@ -1,0 +1,8 @@
+{
+  "name": "inspect-game-cartridges",
+  "version": "1.0.0",
+  "description": "Build a collectible game cartridge in Three.js that lifts from a shelf, turns through 360 degrees and returns to its slot. Use for molded cases, gold finishes, printed labels and drag inspection.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

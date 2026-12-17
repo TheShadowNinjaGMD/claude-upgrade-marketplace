@@ -1,0 +1,8 @@
+{
+  "name": "permission-priming",
+  "version": "1.0.0",
+  "description": "Generates pre-permission priming screens that explain benefits before showing iOS system permission dialogs. Use when user wants to increase permission grant rates, add pre-permission screens, or explain why the app need",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

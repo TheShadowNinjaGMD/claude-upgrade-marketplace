@@ -1,0 +1,8 @@
+{
+  "name": "zoom-mcp",
+  "version": "1.0.0",
+  "description": "Guidance for the bundled Zoom MCP connectors. Use after routing to an MCP workflow when planning or troubleshooting tool-based access to meetings, recordings, meeting assets, or transcripts. Route Zoom Docs requests to t",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

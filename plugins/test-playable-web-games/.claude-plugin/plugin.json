@@ -1,0 +1,8 @@
+{
+  "name": "test-playable-web-games",
+  "version": "1.0.0",
+  "description": "Test a playable browser game end to end with deterministic fixtures and real browser evidence. Use for gameplay QA, regression testing, controls, accessibility, responsive/mobile testing, save flows, console checks, perf",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

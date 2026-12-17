@@ -1,0 +1,8 @@
+{
+  "name": "wifi-wireless",
+  "version": "1.0.0",
+  "description": "Use for authorized wireless security assessment including Wi-Fi capture, WPA handshake analysis, rogue AP detection research, and lab-only deauth testing.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

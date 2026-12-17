@@ -1,0 +1,8 @@
+{
+  "name": "align-diagonal-guides",
+  "version": "1.0.0",
+  "description": "Align vertical guide lines to responsive content edges. Join them with mirrored SVG diagonals, precisely centered outline squares and unobtrusive line entrances.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

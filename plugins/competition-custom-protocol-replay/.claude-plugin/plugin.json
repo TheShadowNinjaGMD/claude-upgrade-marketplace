@@ -1,0 +1,8 @@
+{
+  "name": "competition-custom-protocol-replay",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for custom binary or text protocol recovery, handshake reconstruction, framing, sequence control, checksums, stateful replay, and accepted-sess",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

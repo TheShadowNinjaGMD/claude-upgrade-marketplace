@@ -1,0 +1,8 @@
+{
+  "name": "debug",
+  "version": "1.0.0",
+  "description": "Structured debugging session \u2014 reproduce, isolate, diagnose, and fix. Trigger with an error message or stack trace, \"this works in staging but not prod\", \"something broke after the deploy\", or when behavior diverges from",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

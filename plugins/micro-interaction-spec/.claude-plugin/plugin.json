@@ -1,0 +1,8 @@
+{
+  "name": "micro-interaction-spec",
+  "version": "1.0.0",
+  "description": "Specify one micro-interaction completely \u2014 trigger, rules, feedback, loops, and modes. Use when handing a single interaction to engineering. For motion craft alone use `animation-principles`; for multi-state components u",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

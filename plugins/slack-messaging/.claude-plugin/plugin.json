@@ -1,0 +1,8 @@
+{
+  "name": "slack-messaging",
+  "version": "1.0.0",
+  "description": "Guidance for composing well-formatted, effective Slack messages using mrkdwn syntax",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

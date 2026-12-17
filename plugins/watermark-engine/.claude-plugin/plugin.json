@@ -1,0 +1,8 @@
+{
+  "name": "watermark-engine",
+  "version": "1.0.0",
+  "description": "Generates a watermark overlay system for images and video with configurable positioning, opacity, tiling, and paywall integration for automatic removal on subscription or purchase. Use when user wants to add branding, at",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

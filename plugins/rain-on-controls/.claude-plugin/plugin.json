@@ -1,0 +1,8 @@
+{
+  "name": "rain-on-controls",
+  "version": "1.0.0",
+  "description": "Make rain visibly hit buttons, pills and navigation, gather on curved edges and release as moving drops. Use for contact with UI geometry, including opaque controls.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

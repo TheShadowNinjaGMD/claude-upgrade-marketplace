@@ -1,0 +1,8 @@
+{
+  "name": "stakeholder-alignment",
+  "version": "1.0.0",
+  "description": "Build alignment artifacts \u2014 responsibility matrices, decision rights, and communication plans. Use when unclear ownership stalls decisions. For persuading in the moment, use `design-negotiation` (designer-toolkit).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

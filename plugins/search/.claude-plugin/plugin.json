@@ -1,0 +1,8 @@
+{
+  "name": "search",
+  "version": "1.0.0",
+  "description": "Search across all connected sources in one query. Trigger with \"find that doc about...\", \"what did we decide on...\", \"where was the conversation about...\", or when looking for a decision, document, or discussion that cou",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "tdd-bug-fix",
+  "version": "1.0.0",
+  "description": "Fix bugs using red-green-refactor \u2014 reproduce the bug as a failing test first, then fix it. Use when fixing bugs to ensure they never regress.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

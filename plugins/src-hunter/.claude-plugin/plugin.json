@@ -1,0 +1,8 @@
+{
+  "name": "src-hunter",
+  "version": "1.0.0",
+  "description": "\u5b9e\u6218 SRC / \u4f17\u6d4b / Bug bounty \u6f0f\u6d1e\u6316\u6398\u5de5\u4f5c\u6d41 skill\u3002\u5305\u542b\uff1a5 \u9636\u6bb5\u65b9\u6cd5\u8bba\uff08intake \u2192 recon \u2192 enum \u2192 hunt \u2192 report\uff09\u300119 \u4e2a\u653b\u51fb\u7c7b playbook\uff08SQLi/XSS/RCE/SSRF/IDOR/CSRF/Path Traversal/File Upload/SSTI/XXE/Race/HTTP Smuggling/OAuth/JWT/SAML/GraphQL/Mobile/",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

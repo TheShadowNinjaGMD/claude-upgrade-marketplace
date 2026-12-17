@@ -1,0 +1,8 @@
+{
+  "name": "build-game-camera-controls",
+  "version": "1.0.0",
+  "description": "Implement or tune Three.js game cameras. Use for isometric framing, follow behavior, orbit/zoom limits, occlusion, lock-on, camera shake, touch camera controls, and camera regression tests.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

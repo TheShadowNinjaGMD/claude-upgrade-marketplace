@@ -1,0 +1,8 @@
+{
+  "name": "animate-chrome-wordmarks",
+  "version": "1.0.0",
+  "description": "Animate a retro liquid-chrome logo or game trailer end card with shaders. Use when a supplied transparent wordmark should grow from beads of metal, resolve into its exact lettering and hold for a readable finish.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

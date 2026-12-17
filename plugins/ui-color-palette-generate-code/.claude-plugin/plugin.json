@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-generate-code",
+  "version": "1.0.0",
+  "description": "Export palette configuration as code or design tokens via the generate_code MCP tool using base and themes. Supports CSS, SCSS, Less, Tailwind v3/v4, SwiftUI, UIKit, Compose, Android resources, DTCG, Style Dictionary, CS",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

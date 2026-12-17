@@ -1,0 +1,8 @@
+{
+  "name": "deal-review",
+  "version": "1.0.0",
+  "description": "Deep-dive on a single opportunity - signal-adjusted health score, risks, gaps in qualification, and recommended next actions. Use when the user asks \"review the [account] deal\", \"deal review on [opp]\", \"is [opp] going to",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

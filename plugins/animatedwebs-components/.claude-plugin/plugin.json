@@ -1,0 +1,8 @@
+{
+  "name": "animatedwebs-components",
+  "version": "1.0.0",
+  "description": "Add polished animated UI components (buttons, text effects, backgrounds, cards, loaders, sections) from the AnimatedWebs UI Library, or generate a new one. Use when the user asks for an animated button, heading effect, b",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

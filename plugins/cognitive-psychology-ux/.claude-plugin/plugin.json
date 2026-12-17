@@ -1,0 +1,8 @@
+{
+  "name": "cognitive-psychology-ux",
+  "version": "1.0.0",
+  "description": "Laws of UX (Fitts, Hick, Miller, Jakob, Peak-End, Doherty), Gestalt principles, cognitive biases, mental models, attention, and memory constraints. Use when auditing cognitive load, sizing tap targets, reducing choice ov",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

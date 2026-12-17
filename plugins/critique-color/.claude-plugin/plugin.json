@@ -1,0 +1,8 @@
+{
+  "name": "critique-color",
+  "version": "1.0.0",
+  "description": "Critique a rendered screen's colour \u2014 contrast ratios, palette coherence, and semantic meaning. Use when reviewing one screen. For a product-wide WCAG audit use `accessibility-audit` (design-systems); for building the pa",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

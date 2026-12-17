@@ -1,0 +1,8 @@
+{
+  "name": "app-icon-generator",
+  "version": "1.0.0",
+  "description": "Generates an app icon for macOS or iOS \u2014 a fast CoreGraphics placeholder and/or flat layered source art to finish in Icon Composer (the Liquid Glass / iOS 26+ standard). Produces appearance variants (light/dark/tinted) a",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

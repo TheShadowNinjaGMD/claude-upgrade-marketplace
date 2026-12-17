@@ -1,0 +1,8 @@
+{
+  "name": "responsive-block-patterns",
+  "version": "1.0.0",
+  "description": "How every block and component transforms across breakpoints: container queries, fluid scaling, breakpoint transformation catalogs, responsive grids, and mobile-first CSS with production code. Use when a layout must survi",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "alarmkit",
+  "version": "1.0.0",
+  "description": "AlarmKit integration for scheduling alarms and timers with custom UI, Live Activities, and snooze support. Use when implementing alarm or timer features in iOS 26+ apps.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

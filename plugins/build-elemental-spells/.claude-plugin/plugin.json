@@ -1,0 +1,8 @@
+{
+  "name": "build-elemental-spells",
+  "version": "1.0.0",
+  "description": "Implement fireballs, chain lightning and frost bolts that hit enemies and react to the world. Use when a playable spell needs targeting, travel, contact, elemental effects and synchronized damage in a real-time 3D game.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

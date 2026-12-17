@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-audit-palette",
+  "version": "1.0.0",
+  "description": "Audit color pairs for contrast compliance against WCAG 2.2 and APCA standards. Use when the user wants to check accessibility, validate color pairings, or compute a global contrast score for a palette.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

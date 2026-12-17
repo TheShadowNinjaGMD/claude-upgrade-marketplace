@@ -1,0 +1,8 @@
+{
+  "name": "tracking-game-metrics",
+  "version": "1.0.0",
+  "description": "Use when the user shares game analytics or KPIs (retention, D1, D7, playtime, CPI, CTR, ARPDAU, eCPM, installs, ROAS, ratings), asks how a live or test game is doing, whether to kill, iterate, pitch to a publisher or sca",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

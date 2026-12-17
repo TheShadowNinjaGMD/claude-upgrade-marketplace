@@ -1,0 +1,8 @@
+{
+  "name": "test-generator",
+  "version": "1.0.0",
+  "description": "Generate test templates for unit tests, integration tests, and UI tests using Swift Testing and XCTest. Use when adding tests to iOS/macOS apps.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

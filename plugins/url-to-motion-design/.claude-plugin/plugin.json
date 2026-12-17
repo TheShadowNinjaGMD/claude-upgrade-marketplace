@@ -1,0 +1,8 @@
+{
+  "name": "url-to-motion-design",
+  "version": "1.0.0",
+  "description": "Turn a launch film, product video or post at a URL (an X or Twitter post, YouTube, Vimeo, a direct video link) into Fil HTML motion scenes. Captures the film's best 5 to 10 distinct motion-graphics shots as screenshots a",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

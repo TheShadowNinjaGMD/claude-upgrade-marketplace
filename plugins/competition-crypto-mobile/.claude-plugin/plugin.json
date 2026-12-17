@@ -1,0 +1,8 @@
+{
+  "name": "competition-crypto-mobile",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for crypto, encoding, steganography, APK, IPA, and mobile trust-boundary challenges. Use when the user asks to decode a blob, recover a transfo",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

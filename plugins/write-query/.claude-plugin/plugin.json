@@ -1,0 +1,8 @@
+{
+  "name": "write-query",
+  "version": "1.0.0",
+  "description": "Write optimized SQL for your dialect with best practices. Use when translating a natural-language data need into SQL, building a multi-CTE query with joins and aggregations, optimizing a query against a large partitioned",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

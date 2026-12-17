@@ -1,0 +1,8 @@
+{
+  "name": "d-sky-rays",
+  "version": "1.0.0",
+  "description": "Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun position, controlled foreground spill, and scalable post-processing. Use for rays of light from the sky, su",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

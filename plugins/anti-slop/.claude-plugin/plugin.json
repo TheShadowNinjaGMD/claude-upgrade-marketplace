@@ -1,0 +1,8 @@
+{
+  "name": "anti-slop",
+  "version": "1.0.0",
+  "description": "Rejects glassmorphism, rainbow CTAs, cartoon empty states, and SaaS visual clutter. Use when reviewing AI-generated UI, polishing visuals, or removing decorative noise.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

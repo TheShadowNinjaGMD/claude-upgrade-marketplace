@@ -1,0 +1,8 @@
+{
+  "name": "d-cloth-material",
+  "version": "1.0.0",
+  "description": "Build convincing woven cloth in Three.js, with a thread-level weave normal map, sheen and anisotropic highlights, folds that never stretch the texture, hems with thickness, stitches, seams, frayed edges, fold occlusion, ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

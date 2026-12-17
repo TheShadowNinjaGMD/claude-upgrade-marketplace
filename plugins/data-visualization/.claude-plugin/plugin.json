@@ -1,0 +1,8 @@
+{
+  "name": "data-visualization",
+  "version": "1.0.0",
+  "description": "Select chart types and design data encodings \u2014 marks, axes, labels, and accessible chart styling. Use when presenting data graphically. Owns chart selection and encoding only; the categorical colour ramp itself belongs t",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

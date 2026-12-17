@@ -1,0 +1,8 @@
+{
+  "name": "research-repository",
+  "version": "1.0.0",
+  "description": "Build a repository that makes findings findable, reusable, and cumulative across teams. Use when the same research keeps getting redone. For synthesising one study, use `affinity-diagram`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

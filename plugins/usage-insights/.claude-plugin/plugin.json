@@ -1,0 +1,8 @@
+{
+  "name": "usage-insights",
+  "version": "1.0.0",
+  "description": "Generates user-facing usage statistics, activity summaries, and personalized insights dashboards (weekly recaps, year-in-review, Spotify Wrapped-style). Use when user wants to show usage stats, activity insights, or shar",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

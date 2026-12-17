@@ -1,0 +1,8 @@
+{
+  "name": "reveal-ink-on-hover",
+  "version": "1.0.0",
+  "description": "Build a local ink-proof reveal under the pointer on a painting or transparent cutout, with aligned artwork, soft brush edges, touch interaction and a keyboard alternative.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

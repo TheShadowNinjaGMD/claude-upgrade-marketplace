@@ -1,0 +1,8 @@
+{
+  "name": "doherty-threshold",
+  "version": "1.0.0",
+  "description": "Apply the Doherty Threshold \u2014 keep system response under 400ms to preserve user flow. Use when diagnosing perceived slowness or setting a performance budget. For what to show during unavoidable waits, use `loading-states",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

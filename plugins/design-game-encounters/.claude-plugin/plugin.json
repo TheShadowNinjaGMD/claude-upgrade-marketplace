@@ -1,0 +1,8 @@
+{
+  "name": "design-game-encounters",
+  "version": "1.0.0",
+  "description": "Design, implement, tune, or test Three.js action-game encounters. Use for arena layout, enemy composition, spawn pacing, objectives, boss phases, reward cadence, encounter fixtures, and difficulty validation.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

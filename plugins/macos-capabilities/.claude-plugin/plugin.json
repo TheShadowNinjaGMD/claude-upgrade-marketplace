@@ -1,0 +1,8 @@
+{
+  "name": "macos-capabilities",
+  "version": "1.0.0",
+  "description": "Expert guidance on macOS platform capabilities. Covers sandboxing, app extensions, menu bar apps, and background execution. Use when implementing system integration features.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

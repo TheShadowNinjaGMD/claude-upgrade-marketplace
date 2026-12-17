@@ -1,0 +1,8 @@
+{
+  "name": "design-sprint-plan",
+  "version": "1.0.0",
+  "description": "Plan and facilitate a design sprint from challenge framing through prototype testing. Use when compressing discovery into days. For ongoing team cadence, use `team-workflow`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

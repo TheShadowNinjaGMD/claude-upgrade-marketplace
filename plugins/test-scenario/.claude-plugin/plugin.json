@@ -1,0 +1,8 @@
+{
+  "name": "test-scenario",
+  "version": "1.0.0",
+  "description": "Write realistic usability task scenarios with success criteria and facilitation notes. Use when you have a study and need the tasks. For the surrounding study design, use `usability-test-plan` (design-research).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

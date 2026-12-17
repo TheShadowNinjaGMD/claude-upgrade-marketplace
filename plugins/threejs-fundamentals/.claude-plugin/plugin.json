@@ -1,0 +1,8 @@
+{
+  "name": "threejs-fundamentals",
+  "version": "1.0.0",
+  "description": "Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies, transforms, core math and cleanup, on WebGL or with WebGPU and TSL. Use when creating a scene from scr",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

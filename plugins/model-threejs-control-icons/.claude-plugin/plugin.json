@@ -1,0 +1,8 @@
+{
+  "name": "model-threejs-control-icons",
+  "version": "1.0.0",
+  "description": "Model and light detailed Three.js icons for small interface controls. Use for miniature objects, physically based materials, and a reusable high-density icon atlas.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

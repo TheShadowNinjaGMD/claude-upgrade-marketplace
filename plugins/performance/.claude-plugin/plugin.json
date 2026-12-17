@@ -1,0 +1,8 @@
+{
+  "name": "performance",
+  "version": "1.0.0",
+  "description": "Performance profiling and SwiftUI debugging skills \u2014 Instruments guidance, hangs, memory issues, slow launches, energy drain, unnecessary re-renders, and view identity problems. Use when an app is slow, janky, or resourc",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

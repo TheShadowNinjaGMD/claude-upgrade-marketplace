@@ -1,0 +1,8 @@
+{
+  "name": "cobejs",
+  "version": "1.0.0",
+  "description": "Use when adding a lightweight interactive globe with cobe (canvas setup, markers, interaction, performance, integration with React/Next.js).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

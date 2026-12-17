@@ -1,0 +1,8 @@
+{
+  "name": "ctf-sandbox",
+  "version": "1.0.0",
+  "description": "Thin PRIMARY for CTF / AWD / \u9776\u573a multi-type orchestration. Hands off to the sidecar CTF-Sandbox-Orchestrator. Use when the user says CTF, AWD, \u9776\u573a, or \u6bd4\u8d5b\u9898 and no more specific pwn/APK/IDA route already won.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

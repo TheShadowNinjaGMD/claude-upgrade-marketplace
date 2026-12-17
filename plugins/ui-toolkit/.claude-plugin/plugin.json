@@ -1,0 +1,8 @@
+{
+  "name": "ui-toolkit",
+  "version": "1.0.0",
+  "description": "Reference skill for Zoom Video SDK UI Toolkit. Use after routing to a web video workflow when you want prebuilt React UI instead of building a fully custom Video SDK interface.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

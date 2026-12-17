@@ -1,0 +1,8 @@
+{
+  "name": "zoom-apps-sdk",
+  "version": "1.0.0",
+  "description": "Reference skill for Zoom Apps SDK. Use after routing to an in-client app workflow when building web apps that run inside Zoom meetings, webinars, the main client, or Zoom Phone.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

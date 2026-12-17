@@ -1,0 +1,8 @@
+{
+  "name": "lapsed-user",
+  "version": "1.0.0",
+  "description": "Generates lapsed user detection and re-engagement screens with personalized return experiences, win-back offers, and inactivity tracking. Use when user wants to re-engage inactive users, detect lapsed users, or build ret",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

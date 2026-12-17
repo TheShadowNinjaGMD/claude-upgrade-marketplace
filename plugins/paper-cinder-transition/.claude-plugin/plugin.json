@@ -1,0 +1,8 @@
+{
+  "name": "paper-cinder-transition",
+  "version": "1.0.0",
+  "description": "Change between pages, chapters or scenes with a paper-burn transition, a ragged ember line that sweeps across the frame, chars the old page ahead of it and reveals the next scene live behind it, written as one WebGL comp",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

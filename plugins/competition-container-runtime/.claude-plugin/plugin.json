@@ -1,0 +1,8 @@
+{
+  "name": "competition-container-runtime",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for live container runtime analysis, mounted secrets, sidecars, namespaces, init containers, entrypoint drift, and route-to-container resolutio",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

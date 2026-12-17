@@ -1,0 +1,8 @@
+{
+  "name": "build-vesperfall-review-assets",
+  "version": "1.0.0",
+  "description": "Build truthful Vesperfall asset-library review pairs from transparent PNG references and live Three.js, FBX, or img2threejs models. Use when adding a character, enemy, prop, or equipment asset to the Vesperfall catalog; ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

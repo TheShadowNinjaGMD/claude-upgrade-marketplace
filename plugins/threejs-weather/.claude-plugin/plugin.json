@@ -1,0 +1,8 @@
+{
+  "name": "threejs-weather",
+  "version": "1.0.0",
+  "description": "Put weather into a Three.js scene that reads as weather \u2014 rain anchored inside the frustum, a storm that is the rain leaned on rather than a second system, lightning on its own light with thunder scheduled by distance, s",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

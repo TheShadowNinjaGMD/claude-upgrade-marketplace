@@ -1,0 +1,8 @@
+{
+  "name": "account-plan",
+  "version": "1.0.0",
+  "description": "Build or refresh a strategic account plan - current state, goals, stakeholder coverage, opportunity map, risks, and the action plan - written to a doc and key fields synced to the CRM. Use when the user says \"build an ac",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

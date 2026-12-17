@@ -1,0 +1,8 @@
+{
+  "name": "swiftdata",
+  "version": "1.0.0",
+  "description": "SwiftData skills \u2014 class inheritance patterns for hierarchical models, type-based querying, polymorphic relationships, and inheritance-vs-enum decisions. Use when designing SwiftData model hierarchies.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

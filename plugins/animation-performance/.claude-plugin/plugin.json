@@ -1,0 +1,8 @@
+{
+  "name": "animation-performance",
+  "version": "1.0.0",
+  "description": "Keep web animations inside the frame budget \u2014 animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, c",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

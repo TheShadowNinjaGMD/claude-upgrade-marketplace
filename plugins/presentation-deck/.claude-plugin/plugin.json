@@ -1,0 +1,8 @@
+{
+  "name": "presentation-deck",
+  "version": "1.0.0",
+  "description": "Structure a design presentation for a specific audience and decision. Use when presenting internally. For a portfolio narrative use `case-study`; for the written argument use `design-rationale`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

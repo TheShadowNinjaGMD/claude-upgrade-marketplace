@@ -1,0 +1,8 @@
+{
+  "name": "identity-federation",
+  "version": "1.0.0",
+  "description": "Use for authorized assessment of federated identity systems including SAML, OIDC, OAuth2 flows, SSO misconfiguration, and token confusion issues.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "values",
+  "version": "1.0.0",
+  "description": "For what the end user sees \u2014 how this project sets its values and elements \u2014 its theme, spacing, typography, and the element each role comes out as. Use when a phase needs a value or an element recorded, written or check",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

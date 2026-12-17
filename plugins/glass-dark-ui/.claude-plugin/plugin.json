@@ -1,0 +1,8 @@
+{
+  "name": "glass-dark-ui",
+  "version": "1.0.0",
+  "description": "Build dark-mode glassmorphism interfaces with readable contrast, frosted surfaces, and gradient borders using a pseudo-element mask. Use when asked for glass cards, frosted dark hero sections, blur panels, or dark UI sys",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "animate-3d-construction",
+  "version": "1.0.0",
+  "description": "Animate the assembly of placeable structures and upgrades in a 3D game. Use for construction sequences, scaffolding, staged mesh reveals and time-lapses that must finish in the exact playable model state.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

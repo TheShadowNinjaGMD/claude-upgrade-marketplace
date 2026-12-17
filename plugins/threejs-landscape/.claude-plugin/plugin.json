@@ -1,0 +1,8 @@
+{
+  "name": "threejs-landscape",
+  "version": "1.0.0",
+  "description": "Build a live Three.js landscape that stays quiet behind a subject \u2014 a noise heightfield on a polar grid so resolution follows the lens, ground coloured by slope and moisture rather than by texture, instanced GPU grass wh",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

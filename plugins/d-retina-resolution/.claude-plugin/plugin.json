@@ -1,0 +1,8 @@
+{
+  "name": "d-retina-resolution",
+  "version": "1.0.0",
+  "description": "Render a 3D canvas sharply on Retina and HiDPI displays, including explicit 200 percent resolution, synchronized renderer and post-processing sizes, correct pointer coordinates, and measured quality fallbacks. Use for bl",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

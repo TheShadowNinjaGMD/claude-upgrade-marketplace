@@ -1,0 +1,8 @@
+{
+  "name": "run-simulator",
+  "version": "1.0.0",
+  "description": "Build, install, launch, and screenshot an iOS app in the Simulator to verify a change visually. Use when the user wants to run the app, see a change live, screenshot the running app, or confirm a UI fix actually works (n",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

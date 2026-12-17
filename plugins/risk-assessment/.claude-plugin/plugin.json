@@ -1,0 +1,8 @@
+{
+  "name": "risk-assessment",
+  "version": "1.0.0",
+  "description": "Identify, assess, and mitigate operational risks. Trigger with \"what are the risks\", \"risk assessment\", \"risk register\", \"what could go wrong\", or when the user is evaluating risks associated with a project, vendor, proc",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

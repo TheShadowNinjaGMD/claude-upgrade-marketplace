@@ -1,0 +1,8 @@
+{
+  "name": "image-to-rigged-character",
+  "version": "1.0.0",
+  "description": "Turn a character's front (and back) view into a textured, rigged, animated 3D model that plays idle, walk and run in three.js. Covers choosing the route (Tripo Studio's H3.5 Preview for the most detail, Smart Mesh for cl",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

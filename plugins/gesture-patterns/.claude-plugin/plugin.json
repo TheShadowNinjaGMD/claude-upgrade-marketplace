@@ -1,0 +1,8 @@
+{
+  "name": "gesture-patterns",
+  "version": "1.0.0",
+  "description": "Design gesture interactions for touch and pointer \u2014 swipe, drag, long-press, and their discoverability. Use when input is gestural. For OS-standard gestures on iOS and Android, use `platform-conventions` (ui-design).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "paint-ink-on-scroll",
+  "version": "1.0.0",
+  "description": "Animate a transparent background drawing as it first enters the viewport. Use a subject-specific brush path, irregular bristles and wet-to-dry ink for maps, architecture and illustrations on scroll.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

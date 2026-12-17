@@ -1,0 +1,8 @@
+{
+  "name": "wireframe-spec",
+  "version": "1.0.0",
+  "description": "Specify wireframe layout \u2014 content priority, component placement, and annotation. Use when defining structure before visual design. For grid mechanics, use `layout-grid` (ui-design).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

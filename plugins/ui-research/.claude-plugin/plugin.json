@@ -1,0 +1,8 @@
+{
+  "name": "ui-research",
+  "version": "1.0.0",
+  "description": "Research a UI question before building \u2014 open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact value",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

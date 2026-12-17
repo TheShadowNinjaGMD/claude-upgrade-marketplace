@@ -1,0 +1,8 @@
+{
+  "name": "iterate-until-verified",
+  "version": "1.0.0",
+  "description": "Apply a prompt-agnostic execution and verification loop to any substantial task while preserving the original request. Use when the user asks to fan out work, use subagents or independent reviewers, loop until done, benc",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

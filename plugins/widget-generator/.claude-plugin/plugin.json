@@ -1,0 +1,8 @@
+{
+  "name": "widget-generator",
+  "version": "1.0.0",
+  "description": "Generate WidgetKit widgets for iOS/macOS home screen and lock screen with timeline providers, interactive elements, and App Intent configuration. Use when adding widgets to an app.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

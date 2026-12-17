@@ -1,0 +1,8 @@
+{
+  "name": "ad-attribution",
+  "version": "1.0.0",
+  "description": "Privacy-preserving ad measurement with AdAttributionKit (SKAdNetwork's successor) \u2014 install and re-engagement attribution, conversion-value strategy under crowd anonymity, and end-to-end postback testing. Use when runnin",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

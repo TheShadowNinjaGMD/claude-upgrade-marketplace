@@ -1,0 +1,8 @@
+{
+  "name": "coding-best-practices",
+  "version": "1.0.0",
+  "description": "Reviews macOS Swift 6+ code for modern idioms, SOLID principles, SwiftData patterns, and concurrency best practices. Use when reviewing macOS code quality or asking about best practices.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

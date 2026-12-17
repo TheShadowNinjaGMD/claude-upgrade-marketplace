@@ -1,0 +1,8 @@
+{
+  "name": "run-device",
+  "version": "1.0.0",
+  "description": "Build, install, and launch an iOS app on a physical iPhone or iPad entirely from the command line (no Xcode GUI), using xcodebuild + devicectl. Use when the user wants to run, test, or screenshot their app on a real devi",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

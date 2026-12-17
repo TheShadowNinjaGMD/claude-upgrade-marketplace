@@ -1,0 +1,8 @@
+{
+  "name": "typography",
+  "version": "1.0.0",
+  "description": "Defines typographic scales, weight limits, and line-height pairing. Use when setting type styles, headings, body copy sizes, or fixing noisy type hierarchies.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

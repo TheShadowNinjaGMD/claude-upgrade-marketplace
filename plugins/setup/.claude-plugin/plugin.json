@@ -1,0 +1,8 @@
+{
+  "name": "setup",
+  "version": "1.0.0",
+  "description": "First-run setup - checks which tools are connected, shows what's connected and what each one unlocks, learns how you write from your sent email, and renders a starter dashboard right away with no upfront interview. When ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

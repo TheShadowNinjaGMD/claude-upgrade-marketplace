@@ -1,0 +1,8 @@
+{
+  "name": "design-debt-audit",
+  "version": "1.0.0",
+  "description": "Inventory and prioritise accumulated design inconsistencies across a product. Use when drift has built up over time. For token coverage specifically use `design-token-audit` (designer-toolkit); for WCAG gaps use `accessi",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

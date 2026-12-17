@@ -1,0 +1,8 @@
+{
+  "name": "swiftui-pro",
+  "version": "1.0.0",
+  "description": "Comprehensively reviews SwiftUI code for best practices on modern APIs, maintainability, and performance. Use when reading, writing, or reviewing SwiftUI projects.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

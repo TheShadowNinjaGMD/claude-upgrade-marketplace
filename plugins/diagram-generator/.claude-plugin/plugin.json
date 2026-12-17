@@ -1,0 +1,8 @@
+{
+  "name": "diagram-generator",
+  "version": "1.0.0",
+  "description": "generate, refine, validate, and render diagrams from natural language, notes, code snippets, schemas, tables, or existing diagram source. use for flowcharts, swimlanes, sequence diagrams, state diagrams, er diagrams, cla",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

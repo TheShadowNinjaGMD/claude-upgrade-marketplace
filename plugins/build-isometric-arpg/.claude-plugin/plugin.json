@@ -1,0 +1,8 @@
+{
+  "name": "build-isometric-arpg",
+  "version": "1.0.0",
+  "description": "Build or extend a playable isometric action RPG in Three.js, React, or similar web technology. Use for game-loop architecture, camera and movement, zones, combat integration, content data, progression, saves, or producti",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

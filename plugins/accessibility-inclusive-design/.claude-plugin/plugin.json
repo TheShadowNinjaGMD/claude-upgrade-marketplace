@@ -1,0 +1,8 @@
+{
+  "name": "accessibility-inclusive-design",
+  "version": "1.0.0",
+  "description": "WCAG 2.2 compliance, ARIA authoring patterns, screen reader and keyboard navigation, color contrast, and cognitive/neurodiversity accommodations. Use when auditing accessibility, fixing a11y violations, choosing ARIA rol",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

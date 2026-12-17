@@ -1,0 +1,8 @@
+{
+  "name": "corner-diagonals",
+  "version": "1.0.0",
+  "description": "Apply diagonal-cut corners and chamfered edges to buttons, cards, panels, and container shells. Use when a design needs precise geometric framing, sci-fi UI surfaces, clipped-corner controls, or engineered sharp containe",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

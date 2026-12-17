@@ -1,0 +1,8 @@
+{
+  "name": "pipeline-review",
+  "version": "1.0.0",
+  "description": "Stage-by-stage pipeline health check - coverage, aging, conversion, and at-risk deals - from CRM opportunity data. Use when the user asks \"review my pipeline\", \"pipeline health\", \"where's my pipeline stuck\", \"weekly pipe",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

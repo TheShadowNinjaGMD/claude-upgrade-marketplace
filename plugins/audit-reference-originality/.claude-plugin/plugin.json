@@ -1,0 +1,8 @@
+{
+  "name": "audit-reference-originality",
+  "version": "1.0.0",
+  "description": "Audit a website or digital experience against its supplied source references for originality and plagiarism risk. Use when Codex must compare current or historical site output with reference pages, capture packs, screens",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "implementation-spec",
+  "version": "1.0.0",
+  "description": "Master orchestrator that generates all implementation specs (PRD, Architecture, UX, Implementation, Test, Release) from product plan. Use when generating complete specification package.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "law-of-continuity",
+  "version": "1.0.0",
+  "description": "Apply the Law of Continuity \u2014 the eye follows alignment and unbroken paths. Use when sequencing steps, aligning content, or designing carousels and timelines. For grouping rather than sequencing, use `law-of-proximity`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

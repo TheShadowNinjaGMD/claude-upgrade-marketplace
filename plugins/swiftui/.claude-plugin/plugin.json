@@ -1,0 +1,8 @@
+{
+  "name": "swiftui",
+  "version": "1.0.0",
+  "description": "SwiftUI framework skills \u2014 data flow (identity, Observation, state ownership), layout & containers (Layout protocol, lazy-stack performance), AlarmKit, 3D charts, rich text editing, customizable toolbars, and WebKit embe",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

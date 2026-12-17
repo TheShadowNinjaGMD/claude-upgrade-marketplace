@@ -1,0 +1,8 @@
+{
+  "name": "competition-oauth-oidc-chain",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for OAuth, OIDC, redirect flows, state or nonce handling, PKCE, token exchange, refresh logic, claim mapping, and accepted login paths. Use whe",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

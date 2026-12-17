@@ -1,0 +1,8 @@
+{
+  "name": "explain-interface",
+  "version": "1.0.0",
+  "description": "Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

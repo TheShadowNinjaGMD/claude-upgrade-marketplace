@@ -1,0 +1,8 @@
+{
+  "name": "game-dev-character-model",
+  "version": "1.0.0",
+  "description": "Create a realistic, AAA-looking 3D character model for a game or web scene, from a description or a reference video/image, as a textured, rigged GLB standing in a relaxed pose in a lit three.js viewer. Covers designing a",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

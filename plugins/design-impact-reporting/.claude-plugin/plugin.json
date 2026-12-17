@@ -1,0 +1,8 @@
+{
+  "name": "design-impact-reporting",
+  "version": "1.0.0",
+  "description": "Communicate design's contribution to business and user outcomes in stakeholder language. Use when reporting results upward. For choosing the metrics in the first place, use `metrics-definition` (ux-strategy).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

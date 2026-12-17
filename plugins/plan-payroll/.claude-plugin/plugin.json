@@ -1,0 +1,8 @@
+{
+  "name": "plan-payroll",
+  "version": "1.0.0",
+  "description": "Runs the payroll-confidence chain end to end \u2014 forecasts cash across the payroll window with cash-flow-snapshot, ranks and drafts overdue-invoice reminders with invoice-chase to close any gap, then assembles timesheets, ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

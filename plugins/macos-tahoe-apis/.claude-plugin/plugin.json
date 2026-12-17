@@ -1,0 +1,8 @@
+{
+  "name": "macos-tahoe-apis",
+  "version": "1.0.0",
+  "description": "Guide to macOS 26 Tahoe APIs and features. Covers Apple Intelligence (FoundationModels), MLX framework, and Continuity. Use when implementing macOS 26 specific features.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

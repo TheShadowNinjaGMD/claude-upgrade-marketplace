@@ -1,0 +1,8 @@
+{
+  "name": "enrich-lead",
+  "version": "1.0.0",
+  "description": "Instant lead enrichment. Drop a name, company, LinkedIn URL, or email and get the full contact card with email, phone, title, company intel, and next actions.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

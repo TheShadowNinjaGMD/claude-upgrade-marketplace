@@ -1,0 +1,8 @@
+{
+  "name": "gamemaker-gml",
+  "version": "1.0.0",
+  "description": "Best practices for GameMaker Language (GML) development, covering scripts, object events, rooms, data structures, and performance-minded game code. Use when writing GML scripts or object event code in GameMaker Studio, s",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

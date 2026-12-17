@@ -1,0 +1,8 @@
+{
+  "name": "competition-linux-credential-pivot",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for Linux credential artifacts, service tokens, SSH material, cloud and container secrets, socket-level trust, and host-to-host pivot chains. U",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

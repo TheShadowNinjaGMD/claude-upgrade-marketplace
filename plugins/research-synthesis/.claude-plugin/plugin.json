@@ -1,0 +1,8 @@
+{
+  "name": "research-synthesis",
+  "version": "1.0.0",
+  "description": "Synthesize user research into themes, insights, and recommendations. Use when you have interview transcripts, survey results, usability test notes, support tickets, or NPS responses that need to be distilled into pattern",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

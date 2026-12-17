@@ -1,0 +1,8 @@
+{
+  "name": "shaders-cursor-ripples",
+  "version": "1.0.0",
+  "description": "Add cursor-following fluid WebGPU distortion over an existing image with the Shaders library's ImageTexture and CursorRipples components. Use when a hero, gallery, or media panel needs a water-ripple mouse effect; when r",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

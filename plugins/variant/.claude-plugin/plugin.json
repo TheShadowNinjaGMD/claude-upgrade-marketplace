@@ -1,0 +1,8 @@
+{
+  "name": "variant",
+  "version": "1.0.0",
+  "description": "Builds multiple variants of a component you're working on and helps you iterate and pick one.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

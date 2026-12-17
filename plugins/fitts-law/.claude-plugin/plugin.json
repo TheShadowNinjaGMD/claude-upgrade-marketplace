@@ -1,0 +1,8 @@
+{
+  "name": "fitts-law",
+  "version": "1.0.0",
+  "description": "Apply Fitts's Law \u2014 target acquisition time depends on size and distance. Use when sizing and positioning controls, especially for touch. For how many controls to show at once, use `hicks-law`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

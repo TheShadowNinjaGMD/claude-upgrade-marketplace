@@ -1,0 +1,8 @@
+{
+  "name": "component-patterns-code",
+  "version": "1.0.0",
+  "description": "Production UI component code in React/TypeScript, SwiftUI, and modern CSS with full state matrices, ARIA attributes, keyboard handling, and design token consumption. Use when building or reviewing a button, modal, form, ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

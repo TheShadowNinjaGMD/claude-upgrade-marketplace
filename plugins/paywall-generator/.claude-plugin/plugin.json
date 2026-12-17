@@ -1,0 +1,8 @@
+{
+  "name": "paywall-generator",
+  "version": "1.0.0",
+  "description": "Generates StoreKit 2 subscription paywall with modern SwiftUI views. Use when user wants to add subscriptions, paywall, or in-app purchases.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

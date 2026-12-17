@@ -1,0 +1,8 @@
+{
+  "name": "write-swift",
+  "version": "1.0.0",
+  "description": "How to write modern Swift well \u2014 modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API desig",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

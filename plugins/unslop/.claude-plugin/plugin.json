@@ -1,0 +1,8 @@
+{
+  "name": "unslop",
+  "version": "1.0.0",
+  "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order,",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

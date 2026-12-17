@@ -1,0 +1,8 @@
+{
+  "name": "subscription-lifecycle",
+  "version": "1.0.0",
+  "description": "Generates StoreKit 2 subscription lifecycle management \u2014 grace periods, billing retry, offer codes, win-back offers, upgrade/downgrade paths, and subscription status monitoring. Use when user needs post-purchase subscrip",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

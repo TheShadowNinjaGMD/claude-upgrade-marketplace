@@ -1,0 +1,8 @@
+{
+  "name": "figma-design-tool-workflows",
+  "version": "1.0.0",
+  "description": "Figma mastery and design-to-code: Auto Layout, component architecture, variable modes, Dev Mode handoff, Figma MCP server integration, Code Connect, and token pipelines. Use when working in Figma, converting designs to c",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

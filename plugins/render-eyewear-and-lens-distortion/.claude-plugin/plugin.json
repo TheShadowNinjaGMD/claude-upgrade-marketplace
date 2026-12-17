@@ -1,0 +1,8 @@
+{
+  "name": "render-eyewear-and-lens-distortion",
+  "version": "1.0.0",
+  "description": "Build and animate first-person spectacles, refractive glass and peripheral vision effects. Use when putting on glasses should visibly change the view through the lenses.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

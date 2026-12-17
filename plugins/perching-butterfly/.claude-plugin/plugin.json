@@ -1,0 +1,8 @@
+{
+  "name": "perching-butterfly",
+  "version": "1.0.0",
+  "description": "Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and takes off when disturbed.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

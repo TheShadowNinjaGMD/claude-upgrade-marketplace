@@ -1,0 +1,8 @@
+{
+  "name": "d-survey-scan",
+  "version": "1.0.0",
+  "description": "Add a replayable world-space survey pulse to an existing Three.js scene. Use for a cyan scanner that briefly traces mesh edges and passes over solid architecture, terrain or water while the camera and gameplay stay live.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

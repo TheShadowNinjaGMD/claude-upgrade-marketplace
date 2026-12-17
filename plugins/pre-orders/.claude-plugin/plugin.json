@@ -1,0 +1,8 @@
+{
+  "name": "pre-orders",
+  "version": "1.0.0",
+  "description": "Generates pre-order setup guides and launch timeline templates for App Store pre-orders. Use when planning a pre-order strategy for a new app launch or major update.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

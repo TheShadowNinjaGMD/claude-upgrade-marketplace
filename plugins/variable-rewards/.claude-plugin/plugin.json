@@ -1,0 +1,8 @@
+{
+  "name": "variable-rewards",
+  "version": "1.0.0",
+  "description": "Generates a variable reward system with randomized rewards, daily bonuses, mystery box mechanics, and ethical engagement caps. Use when user wants daily spins, mystery boxes, random rewards, or gamification reward system",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

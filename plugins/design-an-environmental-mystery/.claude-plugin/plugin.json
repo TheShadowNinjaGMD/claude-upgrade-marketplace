@@ -1,0 +1,8 @@
+{
+  "name": "design-an-environmental-mystery",
+  "version": "1.0.0",
+  "description": "Design and implement a fair exploration puzzle whose physical clues lead to a deduction, a final input and an optional Easter egg. Use for escape rooms, interactive portfolios and first-person adventure scenes.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

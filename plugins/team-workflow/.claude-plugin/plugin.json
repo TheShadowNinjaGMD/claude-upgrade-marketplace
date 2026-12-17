@@ -1,0 +1,8 @@
+{
+  "name": "team-workflow",
+  "version": "1.0.0",
+  "description": "Design the team's operating rhythm \u2014 task management, collaboration rituals, and tooling. Use when the day-to-day cadence needs structure. For a time-boxed sprint, use `design-sprint-plan`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "concept-selection",
+  "version": "1.0.0",
+  "description": "Choose between competing concepts against criteria fixed in advance, and record what each rejected concept was testing. Use when several directions are alive and one has to win. For picking which problem to work on, use ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

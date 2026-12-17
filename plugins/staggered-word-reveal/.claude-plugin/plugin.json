@@ -1,0 +1,8 @@
+{
+  "name": "staggered-word-reveal",
+  "version": "1.0.0",
+  "description": "Create subtle editorial word-by-word text reveal animations where each word fades and rises into place once it enters the viewport. Use for premium portfolio headlines, hero copy, section intros, and short marketing text",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

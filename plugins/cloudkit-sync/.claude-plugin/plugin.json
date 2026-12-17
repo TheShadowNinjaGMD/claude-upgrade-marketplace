@@ -1,0 +1,8 @@
+{
+  "name": "cloudkit-sync",
+  "version": "1.0.0",
+  "description": "Generate CloudKit sync infrastructure using CKSyncEngine with conflict resolution, sharing, and account monitoring. Use when adding iCloud sync to an iOS/macOS app.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

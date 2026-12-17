@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-generate-source-colors",
+  "version": "1.0.0",
+  "description": "Generate source colors to seed a palette. Supports three modes \u2014 extract dominant colors from an image, generate from a natural language prompt, or derive harmonies from a base color. Output is a set of ColorConfiguratio",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

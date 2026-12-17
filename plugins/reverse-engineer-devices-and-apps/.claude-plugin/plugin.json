@@ -1,0 +1,8 @@
+{
+  "name": "reverse-engineer-devices-and-apps",
+  "version": "1.0.0",
+  "description": "Find out how a real device or app talks before writing an integration for it, the way Andon wired a HomePod mini over AirPlay (pyatv in a small helper process) and a Philips Hue bridge (mDNS discovery, link-button pairin",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

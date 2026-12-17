@@ -1,0 +1,8 @@
+{
+  "name": "macos",
+  "version": "1.0.0",
+  "description": "Comprehensive macOS development guidance including Swift 6+, SwiftUI, SwiftData, architecture patterns, AppKit bridging, and macOS 26 Tahoe APIs, plus MLX on-device inference, Apple Intelligence on macOS, Continuity, and",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

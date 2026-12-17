@@ -1,0 +1,8 @@
+{
+  "name": "rest-api",
+  "version": "1.0.0",
+  "description": "Reference skill for Zoom REST API. Use after choosing an API-based workflow when you need endpoint selection, resource-management patterns, OAuth requirements, rate-limit awareness, or API error debugging.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "d-realism-with-dream-loop",
+  "version": "1.0.0",
+  "description": "Raise a three.js scene toward a realism target with a scored loop, the way Andon's 3D home was pushed toward \"8 out of 10 in terms of quality and realism\". Covers a scorecard out of 10 per part, a target picture per part",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "spacing",
+  "version": "1.0.0",
+  "description": "Enforces optical alignment, 4/8pt spatial rhythm, and container/line-length constraints. Use when laying out screens, aligning icons to text, setting spacing, or reviewing uneven whitespace.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

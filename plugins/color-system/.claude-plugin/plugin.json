@@ -1,0 +1,8 @@
+{
+  "name": "color-system",
+  "version": "1.0.0",
+  "description": "Build a product colour system \u2014 tonal scales, semantic roles, and contrast compliance. Use when defining or rebuilding colour from scratch. For dark-mode adaptation use `dark-mode-design`; for chart palettes use `data-vi",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

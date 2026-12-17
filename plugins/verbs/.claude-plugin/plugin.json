@@ -1,0 +1,8 @@
+{
+  "name": "verbs",
+  "version": "1.0.0",
+  "description": "Enforces verb-first CTA and button labels; bans OK, Submit, and Proceed. Use when writing buttons, links, menus, or reviewing UI microcopy.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

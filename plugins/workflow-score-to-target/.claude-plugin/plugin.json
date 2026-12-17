@@ -1,0 +1,8 @@
+{
+  "name": "workflow-score-to-target",
+  "version": "1.0.0",
+  "description": "Score work out of 10 against a clear rubric, then improve it round by round until every item reaches the target score the user named (for example \"get it to 8 out of 10\", \"bring everything under 6 up to 6+\"). Covers anch",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

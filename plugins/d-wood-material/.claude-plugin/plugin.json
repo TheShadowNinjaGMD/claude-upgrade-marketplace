@@ -1,0 +1,8 @@
+{
+  "name": "d-wood-material",
+  "version": "1.0.0",
+  "description": "Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary rays, checks, tool marks, end grain, and oil, wax, or lacquer finishes, so the grain follo",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

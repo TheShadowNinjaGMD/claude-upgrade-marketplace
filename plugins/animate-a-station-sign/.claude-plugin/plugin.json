@@ -1,0 +1,8 @@
+{
+  "name": "animate-a-station-sign",
+  "version": "1.0.0",
+  "description": "Build an illuminated station sign in a Three.js room with a Japanese title, sweeping text changes, cached weather and air quality. Use for the lightbox or room moniker above a door or bed.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

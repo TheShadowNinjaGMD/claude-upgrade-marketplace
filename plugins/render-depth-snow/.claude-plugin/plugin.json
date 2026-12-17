@@ -1,0 +1,8 @@
+{
+  "name": "render-depth-snow",
+  "version": "1.0.0",
+  "description": "Build small, windblown Three.js snow with optical depth, irregular translucent ice, bokeh and shutter trails. Use for snowfall that looks flat, oversized, round or streaky.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

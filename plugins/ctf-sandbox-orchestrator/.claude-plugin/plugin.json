@@ -1,0 +1,8 @@
+{
+  "name": "ctf-sandbox-orchestrator",
+  "version": "1.0.0",
+  "description": "Default entrypoint and master ctf-sandbox-orchestrator workflow for CTF, exploit, reverse engineering, DFIR, pwnable, crypto, stego, mobile, AI-agent, cloud, container, Active Directory, Windows-host, and identity challe",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

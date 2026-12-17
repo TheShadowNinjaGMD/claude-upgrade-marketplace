@@ -1,0 +1,8 @@
+{
+  "name": "implement-fog-of-war",
+  "version": "1.0.0",
+  "description": "Implement, tune, debug, or validate soft wall-aware fog of war and gameplay perception in Three.js action games. Use for orthographic or isometric visibility masks, obstacle-aware line of sight, player and enemy vision r",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

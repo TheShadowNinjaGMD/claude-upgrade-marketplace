@@ -1,0 +1,8 @@
+{
+  "name": "critique-information-density",
+  "version": "1.0.0",
+  "description": "Critique a rendered screen's density \u2014 cognitive load, content prioritisation, scanning patterns, and progressive disclosure. Use when a screen feels overwhelming. For the underlying choice-count principle, use `hicks-la",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

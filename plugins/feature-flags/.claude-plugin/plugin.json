@@ -1,0 +1,8 @@
+{
+  "name": "feature-flags",
+  "version": "1.0.0",
+  "description": "Generate feature flag infrastructure with local defaults, remote configuration, SwiftUI integration, and debug menu. Use when adding feature flags or A/B testing to iOS/macOS apps.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "serial-position-effect",
+  "version": "1.0.0",
+  "description": "Apply the Serial Position Effect \u2014 first and last items in a sequence are recalled best. Use when ordering menus, lists, and steps. For emphasising one item regardless of its position, use `von-restorff-effect` (ui-desig",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

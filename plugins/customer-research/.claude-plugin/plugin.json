@@ -1,0 +1,8 @@
+{
+  "name": "customer-research",
+  "version": "1.0.0",
+  "description": "Multi-source research on a customer question or topic with source attribution. Use when a customer asks something you need to look up, investigating whether a bug has been reported before, checking what was previously to",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

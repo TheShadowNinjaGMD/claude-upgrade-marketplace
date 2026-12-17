@@ -1,0 +1,8 @@
+{
+  "name": "change-request",
+  "version": "1.0.0",
+  "description": "Create a change management request with impact analysis and rollback plan. Use when proposing a system or process change that needs approval, preparing a change record for CAB review, documenting risk and rollback steps ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

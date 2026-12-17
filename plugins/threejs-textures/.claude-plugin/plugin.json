@@ -1,0 +1,8 @@
+{
+  "name": "threejs-textures",
+  "version": "1.0.0",
+  "description": "Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas to HDR and KTX2, render targets, texture memory. Use when working with images on materials, UV coordinates, cubemaps, ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

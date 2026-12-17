@@ -1,0 +1,8 @@
+{
+  "name": "light-a-threejs-workspace",
+  "version": "1.0.0",
+  "description": "Construct a procedural Three.js desk interior with textured furniture, a window and blinds, shadowed volumetric daylight, and coupled lighting presets.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

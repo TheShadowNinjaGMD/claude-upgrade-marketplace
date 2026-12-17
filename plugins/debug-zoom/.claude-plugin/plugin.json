@@ -1,0 +1,8 @@
+{
+  "name": "debug-zoom",
+  "version": "1.0.0",
+  "description": "Debug a broken Zoom integration by isolating the failure point and routing into the right Zoom references. Use when auth, API, webhook, SDK, or MCP behavior is failing and you need a ranked hypothesis list plus verificat",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

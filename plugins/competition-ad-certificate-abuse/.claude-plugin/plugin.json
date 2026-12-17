@@ -1,0 +1,8 @@
+{
+  "name": "competition-ad-certificate-abuse",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for AD CS, certificate templates, enrollment rights, EKUs, SAN controls, PKINIT, certificate mapping, and cert-based privilege paths. Use when ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

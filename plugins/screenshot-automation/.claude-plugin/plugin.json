@@ -1,0 +1,8 @@
+{
+  "name": "screenshot-automation",
+  "version": "1.0.0",
+  "description": "Generates an automated App Store screenshot pipeline with UI tests for screenshot capture, device framing, localized caption overlays, and multi-size batch export. Use when user wants automated screenshots, App Store scr",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

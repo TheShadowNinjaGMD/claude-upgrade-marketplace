@@ -1,0 +1,8 @@
+{
+  "name": "long-video-to-short",
+  "version": "1.0.0",
+  "description": "Turn a finished long video (a tutorial, a making-of, a first impression) into a 60-second 9:16 short for Instagram Reels, YouTube Shorts and TikTok, at 1080 \u00d7 1920, 60 fps and under 30 MB, with you on camera as your HeyG",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

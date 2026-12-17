@@ -1,0 +1,8 @@
+{
+  "name": "ci-cd-setup",
+  "version": "1.0.0",
+  "description": "Generate CI/CD configuration for automated builds, tests, and distribution of iOS/macOS apps. Use when setting up GitHub Actions, Xcode Cloud, or fastlane for continuous integration, TestFlight, or App Store deployment.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

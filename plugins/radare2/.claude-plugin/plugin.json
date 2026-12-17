@@ -1,0 +1,8 @@
+{
+  "name": "radare2",
+  "version": "1.0.0",
+  "description": "Upgrade skill module for radare2",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "critique-composition",
+  "version": "1.0.0",
+  "description": "Critique a rendered screen's composition \u2014 balance, whitespace, rhythm, and gestalt grouping. Use when a layout feels off but hierarchy is fine. For emphasis and eye flow specifically, use `critique-visual-hierarchy`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

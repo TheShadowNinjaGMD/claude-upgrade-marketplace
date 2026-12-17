@@ -1,0 +1,8 @@
+{
+  "name": "webkit",
+  "version": "1.0.0",
+  "description": "WebKit integration in SwiftUI using WebView and WebPage for embedding web content, navigation, JavaScript interop, and customization. Use when embedding web content in SwiftUI apps.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

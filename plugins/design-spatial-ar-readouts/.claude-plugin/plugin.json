@@ -1,0 +1,8 @@
+{
+  "name": "design-spatial-ar-readouts",
+  "version": "1.0.0",
+  "description": "Design augmented-reality typography, measurement brackets, reticles and status shapes for moving first-person footage. Use when a label needs to track a real object and remain legible.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

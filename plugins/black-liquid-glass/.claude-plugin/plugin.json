@@ -1,0 +1,8 @@
+{
+  "name": "black-liquid-glass",
+  "version": "1.0.0",
+  "description": "Build near-black, scene-refracting buttons and popovers over a live WebGL hero. Use for white-label glass controls with locally lit borders and viscous ink that collects, merges and drips from their rims.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

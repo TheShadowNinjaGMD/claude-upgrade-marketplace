@@ -1,0 +1,8 @@
+{
+  "name": "audit-ai-design-slop",
+  "version": "1.0.0",
+  "description": "Audit websites, apps, screenshots, mockups, and design code for harmful AI-design clich\u00e9s, generic generated defaults, and established UI defects. Use when the user wants evidence-backed design feedback, an anti-slop rev",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

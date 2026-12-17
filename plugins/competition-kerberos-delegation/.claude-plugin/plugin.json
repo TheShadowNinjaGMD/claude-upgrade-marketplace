@@ -1,0 +1,8 @@
+{
+  "name": "competition-kerberos-delegation",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for Kerberos delegation, SPN trust edges, S4U abuse, RBCD, constrained or unconstrained delegation, and service-ticket acceptance. Use when the",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

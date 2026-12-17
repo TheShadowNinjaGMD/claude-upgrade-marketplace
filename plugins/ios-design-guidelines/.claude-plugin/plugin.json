@@ -1,0 +1,8 @@
+{
+  "name": "ios-design-guidelines",
+  "version": "1.0.0",
+  "description": "Apple Human Interface Guidelines for iPhone. Use when building, reviewing, or refactoring SwiftUI/UIKit interfaces for iOS. Triggers on tasks involving iPhone UI, iOS components, accessibility, Dynamic Type, Dark Mode, o",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

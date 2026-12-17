@@ -1,0 +1,8 @@
+{
+  "name": "database-security",
+  "version": "1.0.0",
+  "description": "Use for authorized database security assessment covering PostgreSQL/MySQL/MSSQL/Mongo/Redis exposure, authz, UDF/command paths, and misconfiguration review.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "start",
+  "version": "1.0.0",
+  "description": "Set up your bio-research environment and explore available tools. Use when first getting oriented with the plugin, checking which literature, drug-discovery, or visualization MCP servers are connected, or surveying avail",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

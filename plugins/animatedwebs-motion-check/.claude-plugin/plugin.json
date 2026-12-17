@@ -1,0 +1,8 @@
+{
+  "name": "animatedwebs-motion-check",
+  "version": "1.0.0",
+  "description": "Check an animated website down its whole scroll before handing it over: screenshots at 0, 25, 50, 75 and 100% scroll on a desktop and a phone, plus a report on script errors, sideways scroll, failed requests, fonts that ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

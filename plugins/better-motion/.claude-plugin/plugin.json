@@ -1,0 +1,8 @@
+{
+  "name": "better-motion",
+  "version": "1.0.0",
+  "description": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

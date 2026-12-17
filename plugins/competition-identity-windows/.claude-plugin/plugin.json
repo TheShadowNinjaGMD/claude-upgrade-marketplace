@@ -1,0 +1,8 @@
+{
+  "name": "competition-identity-windows",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for Active Directory, Kerberos, LDAP, OAuth, enterprise messaging, Windows host forensics, credential material, and lateral-movement challenges",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

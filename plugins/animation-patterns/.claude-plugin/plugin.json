@@ -1,0 +1,8 @@
+{
+  "name": "animation-patterns",
+  "version": "1.0.0",
+  "description": "SwiftUI animation patterns including springs, transitions, PhaseAnimator, KeyframeAnimator, SF Symbol effects, scroll-driven effects, mesh gradients, text renderers, and shader effects. Use when implementing, reviewing, ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

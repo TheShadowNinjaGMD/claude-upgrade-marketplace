@@ -1,0 +1,8 @@
+{
+  "name": "competition-supply-chain",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for CI/CD, registry, dependency drift, artifact provenance, image build, release pipeline, and runtime consumer challenges. Use when the user a",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

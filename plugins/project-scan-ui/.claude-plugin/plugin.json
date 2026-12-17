@@ -1,0 +1,8 @@
+{
+  "name": "project-scan-ui",
+  "version": "1.0.0",
+  "description": "Animate a laser-like optical scan from a Three.js subject into a glass UI, with a shared reveal edge, directional motion blur, timed words and rules, and a usable held state.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "fitness-functions",
+  "version": "1.0.0",
+  "description": "Write architecture fitness functions \u2014 deterministic tests that enforce a project's hard rules (module boundaries, offline guarantees, content contracts) from inside its own test target. Use when a constraint lives only ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

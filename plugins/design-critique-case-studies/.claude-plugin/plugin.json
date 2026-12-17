@@ -1,0 +1,8 @@
+{
+  "name": "design-critique-case-studies",
+  "version": "1.0.0",
+  "description": "Structured design critique using the Liz Lerman Critical Response Process, plus deep-dives on Stripe, Linear, Notion, Airbnb, Figma, and Arc, and post-mortems of redesign failures like Snapchat 2018 and Sonos 2024. Use w",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

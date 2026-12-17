@@ -1,0 +1,8 @@
+{
+  "name": "call-list",
+  "version": "1.0.0",
+  "description": "Builds today's call list. Runs lead-triage to rank the top-5 leads most worth calling, supplies talking points from email history, blocks time on the calendar, and drafts follow-up messages. Trigger on \"call list,\" \"who ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

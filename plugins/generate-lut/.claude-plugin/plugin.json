@@ -1,0 +1,8 @@
+{
+  "name": "generate-lut",
+  "version": "1.0.0",
+  "description": "Generate creative .cube LUTs from photo color-grading requests, preview the exported LUT on a photo, and save a reusable recipe. Use for warm film looks, portraits, travel or street photography, LUT strength adjustments,",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

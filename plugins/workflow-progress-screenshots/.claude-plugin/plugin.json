@@ -1,0 +1,8 @@
+{
+  "name": "workflow-progress-screenshots",
+  "version": "1.0.0",
+  "description": "Show the user real screenshots of the work as it progresses, without being asked. Capture the start, the key moment and the result of every visual change, send them as files with captions as soon as each is ready, and lo",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

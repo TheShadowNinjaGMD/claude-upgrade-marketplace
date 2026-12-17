@@ -1,0 +1,8 @@
+{
+  "name": "iap-finalizer",
+  "version": "1.0.0",
+  "description": "Take a one-time in-app purchase from MISSING_METADATA to READY_TO_SUBMIT in App Store Connect \u2014 set its price schedule and localized display name/description (and optional review screenshot) via the ASC REST API. Use at ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

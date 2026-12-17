@@ -1,0 +1,8 @@
+{
+  "name": "design-motion-for-shot-transitions",
+  "version": "1.0.0",
+  "description": "Design motion graphics and shot transitions driven by a prop, reflection, silhouette or gesture. Use for match cuts, directional blur and chromatic aberration in an edited film.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

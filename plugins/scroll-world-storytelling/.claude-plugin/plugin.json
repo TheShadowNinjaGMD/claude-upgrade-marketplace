@@ -1,0 +1,8 @@
+{
+  "name": "scroll-world-storytelling",
+  "version": "1.0.0",
+  "description": "Turn an article, case study, brand narrative, product journey, or long-form story into a cinematic scroll-driven landing page using one of three renderers: scrubbed video, a real-time Three.js world, or semantic HTML/SVG",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

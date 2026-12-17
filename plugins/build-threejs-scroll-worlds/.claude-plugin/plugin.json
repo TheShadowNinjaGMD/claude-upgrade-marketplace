@@ -1,0 +1,8 @@
+{
+  "name": "build-threejs-scroll-worlds",
+  "version": "1.0.0",
+  "description": "Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosphere, materials, objects, DOM story, and interactions evolve across authored chapters. Use for 3D scro",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

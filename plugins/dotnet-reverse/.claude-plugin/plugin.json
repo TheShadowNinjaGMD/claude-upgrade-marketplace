@@ -1,0 +1,8 @@
+{
+  "name": "dotnet-reverse",
+  "version": "1.0.0",
+  "description": ".NET / C# \u4e8c\u8fdb\u5236\u9006\u5411\u3002\u5f53\u76ee\u6807\u662f .NET assembly\uff08PE \u5934\u542b CLR\u3001.exe/.dll \u6258\u7ba1\u7a0b\u5e8f\uff09\u3001C# \u7f16\u8bd1\u4ea7\u7269\uff08\u542b NativeAOT\uff09\u3001\u7ea2\u961f Sharp* \u5de5\u5177\uff08Rubeus / SharpHound / SharpHound \u7b49\uff09\u3001.NET \u6df7\u6dc6\u7a0b\u5e8f\uff08ConfuserEx / SmartAssembly / Babel / Eazfuscator\uff09\u3001.NET loader / info-stealer / ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

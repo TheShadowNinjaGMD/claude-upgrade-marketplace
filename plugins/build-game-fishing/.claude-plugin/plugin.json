@@ -1,0 +1,8 @@
+{
+  "name": "build-game-fishing",
+  "version": "1.0.0",
+  "description": "Build or improve fishing in a video game. Use for shore casting, believable bites, fish species, rod upgrades, catch journals, keep or release choices, and handing a catch to a cooking system.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

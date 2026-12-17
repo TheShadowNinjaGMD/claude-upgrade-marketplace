@@ -1,0 +1,8 @@
+{
+  "name": "d-orbit-inspect-demo",
+  "version": "1.0.0",
+  "description": "Make a 3D object lean around on hover and open a full inspect view on click. Hover is a damped, bounded camera lean; click lifts the piece off its bench into the hand, where you drag to turn it, coast, dolly with wheel o",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

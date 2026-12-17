@@ -1,0 +1,8 @@
+{
+  "name": "migration-patterns",
+  "version": "1.0.0",
+  "description": "Migration guides for CoreData to SwiftData, UIKit to SwiftUI, ObservableObject to @Observable, XCTest to Swift Testing, Objective-C to Swift, and StoreKit 1 to StoreKit 2. Use when migrating between Apple framework gener",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

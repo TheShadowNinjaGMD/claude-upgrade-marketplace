@@ -1,0 +1,8 @@
+{
+  "name": "competition-dpapi-credential-chain",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for DPAPI masterkeys, vault blobs, browser credential stores, protected secrets, domain backup keys, and secret-to-acceptance replay chains. Us",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

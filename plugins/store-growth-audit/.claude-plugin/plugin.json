@@ -1,0 +1,8 @@
+{
+  "name": "store-growth-audit",
+  "version": "1.0.0",
+  "description": "Stage-by-stage audit of an app's App Store growth machinery against a 54-item P0\u2013P9 playbook \u2014 every item scored from an App Store Connect MCP call, a codebase check, or an explicit question to the user, then routed to t",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

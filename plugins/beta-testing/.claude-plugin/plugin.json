@@ -1,0 +1,8 @@
+{
+  "name": "beta-testing",
+  "version": "1.0.0",
+  "description": "Beta testing strategy for iOS/macOS apps. Covers TestFlight program setup, beta tester recruitment, feedback collection methodology, user interviews, signal-vs-noise interpretation, and go/no-go launch readiness decision",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

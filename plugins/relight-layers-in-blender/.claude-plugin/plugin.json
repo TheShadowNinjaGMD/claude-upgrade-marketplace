@@ -1,0 +1,8 @@
+{
+  "name": "relight-layers-in-blender",
+  "version": "1.0.0",
+  "description": "Light and animate camera-projected scene layers in Blender with a moving raking key, mouse-driven cast shadows, wet reflections and a matching clay or dotted-scan breakdown. Use after a scene has registered materials and",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

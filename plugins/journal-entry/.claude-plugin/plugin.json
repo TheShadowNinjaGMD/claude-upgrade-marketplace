@@ -1,0 +1,8 @@
+{
+  "name": "journal-entry",
+  "version": "1.0.0",
+  "description": "Prepare journal entries with proper debits, credits, and supporting detail. Use when booking month-end accruals (AP, payroll, prepaid), recording depreciation or amortization, posting revenue recognition or deferred reve",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

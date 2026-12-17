@@ -1,0 +1,8 @@
+{
+  "name": "toolbars",
+  "version": "1.0.0",
+  "description": "Modern SwiftUI toolbar patterns including customizable toolbars, search integration, transition effects, and platform-specific behavior. Use when implementing or customizing toolbars in SwiftUI.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

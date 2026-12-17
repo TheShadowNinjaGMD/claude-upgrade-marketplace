@@ -1,0 +1,8 @@
+{
+  "name": "qc-checklist",
+  "version": "1.0.0",
+  "description": "Turn a process description into an operational quality-control checklist \u2014 binary pass/fail checks, acceptance criteria, critical-vs-routine tiers, and failure modes with catch-points. Use when the user says \"build a QC ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

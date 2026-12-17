@@ -1,0 +1,8 @@
+{
+  "name": "scroll-progress-timeline",
+  "version": "1.0.0",
+  "description": "Turn any ordered process into a data-driven vertical or horizontal scroll story with a base line, progress fill, active step states, responsive collapse, semantic fallback, and reduced-motion behavior. Use for onboarding",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

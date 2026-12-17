@@ -1,0 +1,8 @@
+{
+  "name": "competition-k8s-control-plane",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for Kubernetes API analysis, service-account trust, RBAC edges, admission and controller behavior, cluster secrets, workload mutation, and name",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

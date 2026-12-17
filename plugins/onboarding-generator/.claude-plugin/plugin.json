@@ -1,0 +1,8 @@
+{
+  "name": "onboarding-generator",
+  "version": "1.0.0",
+  "description": "Generates value-moment-first onboarding flows for iOS/macOS apps \u2014 the default architecture races a new user to the first felt experience of the app's promised outcome, branching on whether they can experience it right n",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

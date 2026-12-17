@@ -1,0 +1,8 @@
+{
+  "name": "contact-actions",
+  "version": "1.0.0",
+  "description": "Act on a set of contacts \u2014 named contacts, a segment, a filter, or everyone showing a signal: build and clean the audience, preview it, then enroll them in a sequence or Salesforce campaign, add them to a call list, or e",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

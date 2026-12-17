@@ -1,0 +1,8 @@
+{
+  "name": "icon-system",
+  "version": "1.0.0",
+  "description": "Specify an icon system \u2014 grid, sizing, stroke weight, naming, categories, and implementation. Use when standardising iconography. For broader illustration, use `illustration-style` (ui-design).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

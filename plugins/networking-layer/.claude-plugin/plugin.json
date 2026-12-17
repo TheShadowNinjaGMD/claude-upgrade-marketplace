@@ -1,0 +1,8 @@
+{
+  "name": "networking-layer",
+  "version": "1.0.0",
+  "description": "Generates a protocol-based networking layer with async/await, error handling, and swappable implementations. Use when user wants to add API client, networking, or HTTP layer.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "interview-script",
+  "version": "1.0.0",
+  "description": "Write a structured interview guide \u2014 warm-up, core exploration, and wrap-up. Use before running interviews. For analysing what comes back, use `summarize-interview`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "design-system-governance",
+  "version": "1.0.0",
+  "description": "Define how the system evolves \u2014 contribution model, versioning, deprecation, and change management. Use when multiple teams contribute. For driving uptake use `design-system-adoption` (designer-toolkit); for design file ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

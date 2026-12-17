@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-scale-palette",
+  "version": "1.0.0",
+  "description": "Build a full color palette from source colors. Uses get_palette to generate scales and themes, then previews the result visually. Use when the user wants to create a complete palette before auditing, exporting, or deploy",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

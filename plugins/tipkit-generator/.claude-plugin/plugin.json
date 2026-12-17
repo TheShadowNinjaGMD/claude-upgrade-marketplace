@@ -1,0 +1,8 @@
+{
+  "name": "tipkit-generator",
+  "version": "1.0.0",
+  "description": "Generate TipKit infrastructure with inline/popover tips, rules, display frequency, and testing utilities. Use when adding contextual tips or feature discovery to an iOS/macOS app.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

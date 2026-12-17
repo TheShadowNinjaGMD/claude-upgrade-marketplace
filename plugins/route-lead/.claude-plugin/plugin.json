@@ -1,0 +1,8 @@
+{
+  "name": "route-lead",
+  "version": "1.0.0",
+  "description": "Decide who owns an unrouted lead or opportunity and manage the handoff - deterministic routing by the org's own rules, a routing card the human router accepts or overrides, and drafted handoff notes. Use when the user sa",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

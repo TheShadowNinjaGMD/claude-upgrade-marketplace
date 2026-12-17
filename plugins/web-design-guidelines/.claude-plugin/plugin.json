@@ -1,0 +1,8 @@
+{
+  "name": "web-design-guidelines",
+  "version": "1.0.0",
+  "description": "Web platform design and accessibility guidelines. Use when building web interfaces, auditing accessibility, implementing responsive layouts, or reviewing web UI code. Triggers on tasks involving HTML, CSS, web components",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

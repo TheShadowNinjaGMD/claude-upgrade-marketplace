@@ -1,0 +1,8 @@
+{
+  "name": "threejs-postprocessing",
+  "version": "1.0.0",
+  "description": "Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline \u2014 bloom, depth of field, ambient occlusion, custom screen effects. Use when adding visual effects, color grading",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

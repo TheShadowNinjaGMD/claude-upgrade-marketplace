@@ -1,0 +1,8 @@
+{
+  "name": "finding-patterns",
+  "version": "1.0.0",
+  "description": "For what the end user sees \u2014 finds how this project already builds that kind of page (the components its pages reuse, theme values, validation, error handling) and writes it as a checklist before any UI code. Use when an",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

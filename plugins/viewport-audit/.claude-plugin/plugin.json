@@ -1,0 +1,8 @@
+{
+  "name": "viewport-audit",
+  "version": "1.0.0",
+  "description": "Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and after screenshots to your desktop.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

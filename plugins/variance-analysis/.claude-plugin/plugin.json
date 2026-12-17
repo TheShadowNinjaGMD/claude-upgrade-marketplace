@@ -1,0 +1,8 @@
+{
+  "name": "variance-analysis",
+  "version": "1.0.0",
+  "description": "Decompose financial variances into drivers with narrative explanations and waterfall analysis. Use when analyzing budget vs. actual, period-over-period changes, revenue or expense variances, or preparing variance comment",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

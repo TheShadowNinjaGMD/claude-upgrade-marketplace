@@ -1,0 +1,8 @@
+{
+  "name": "integration-test-scaffold",
+  "version": "1.0.0",
+  "description": "Generate cross-module test harness with mock servers, in-memory stores, and test configuration. Use when testing networking + persistence + business logic together.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

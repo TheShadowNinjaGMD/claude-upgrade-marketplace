@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-figma",
+  "version": "1.0.0",
+  "description": "Entry point for UI Color Palette workflows targeting Figma. Use to choose between variables and styles generation.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

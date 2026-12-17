@@ -1,0 +1,8 @@
+{
+  "name": "team-pipeline",
+  "version": "1.0.0",
+  "description": "Leader view - roll up a team's pipeline by rep and stage, flag at-risk deals, and surface coaching moments. Use when the user asks \"show my team's pipeline\", \"team forecast\", \"prep for my team's pipeline review\", or \"whe",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

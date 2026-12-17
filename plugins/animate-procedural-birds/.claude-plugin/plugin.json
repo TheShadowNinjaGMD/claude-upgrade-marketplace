@@ -1,0 +1,8 @@
+{
+  "name": "animate-procedural-birds",
+  "version": "1.0.0",
+  "description": "Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and tail motion, grounded toes and a shadow that holds up in close shots. Use for perching, takeoff, flig",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

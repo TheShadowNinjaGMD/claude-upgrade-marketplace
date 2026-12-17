@@ -1,0 +1,8 @@
+{
+  "name": "digital-forensics",
+  "version": "1.0.0",
+  "description": "Use for authorized digital forensics including memory dumps, disk timelines, PCAP investigation, artifact triage, and IR evidence preservation.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "animate",
+  "version": "1.0.0",
+  "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right \u2014 should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupt",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

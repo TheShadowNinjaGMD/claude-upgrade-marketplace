@@ -1,0 +1,8 @@
+{
+  "name": "texture-3d-game-landscapes",
+  "version": "1.0.0",
+  "description": "Texture navigable 3D landscapes with grounded transitions between meadow, gravel, rock, water margins and snow. Use when terrain tiles repeat visibly, biome edges look painted on or shader and gameplay terrain drift apar",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

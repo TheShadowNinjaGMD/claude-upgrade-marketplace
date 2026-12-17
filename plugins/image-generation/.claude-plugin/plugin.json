@@ -1,0 +1,8 @@
+{
+  "name": "image-generation",
+  "version": "1.0.0",
+  "description": "Best practices for prompting any text-to-image model (e.g. Imagen, Gemini Image, GPT Image, DALL\u00b7E, Stable Diffusion, Flux, Ideogram, Leonardo, Midjourney) to produce predictable, production-quality images. Use this skil",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

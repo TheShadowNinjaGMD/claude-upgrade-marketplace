@@ -1,0 +1,8 @@
+{
+  "name": "pointer-trail-emitter",
+  "version": "1.0.0",
+  "description": "Build a cursor trail whose spacing stays constant at any hand speed, by emitting motes per unit of distance travelled rather than on a timer, so a flick draws the same continuous ribbon as a crawl instead of breaking int",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

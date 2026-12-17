@@ -1,0 +1,8 @@
+{
+  "name": "process-doc",
+  "version": "1.0.0",
+  "description": "Document a business process \u2014 flowcharts, RACI, and SOPs. Use when formalizing a process that lives in someone's head, building a RACI to clarify who owns what, writing an SOP for a handoff or audit, or capturing the exc",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

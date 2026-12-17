@@ -1,0 +1,8 @@
+{
+  "name": "build-rigged-game-assets",
+  "version": "1.0.0",
+  "description": "Create, integrate, or audit production-ready rigged 3D characters and monsters with a main model, skeleton, animation library, sockets, collision contracts, separate character equipment, optimized runtime files, catalog ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

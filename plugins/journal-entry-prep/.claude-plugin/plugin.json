@@ -1,0 +1,8 @@
+{
+  "name": "journal-entry-prep",
+  "version": "1.0.0",
+  "description": "Prepare journal entries with proper debits, credits, and supporting documentation for month-end close. Use when booking accruals, prepaid amortization, fixed asset depreciation, payroll entries, revenue recognition, or a",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

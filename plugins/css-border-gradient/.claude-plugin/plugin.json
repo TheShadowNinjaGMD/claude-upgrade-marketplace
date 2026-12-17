@@ -1,0 +1,8 @@
+{
+  "name": "css-border-gradient",
+  "version": "1.0.0",
+  "description": "Apply subtle gradient-border treatments for premium web surfaces. Use when cards, pricing panels, nav bars, modals, buttons, or hero surfaces need a refined edge highlight without a loud glow.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

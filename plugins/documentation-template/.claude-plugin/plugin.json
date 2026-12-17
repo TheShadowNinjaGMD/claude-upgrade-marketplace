@@ -1,0 +1,8 @@
+{
+  "name": "documentation-template",
+  "version": "1.0.0",
+  "description": "Generate a reusable documentation scaffold for components, patterns, or guidelines. Use when standardising how the system is documented. For the content of one component's spec, use `component-spec`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

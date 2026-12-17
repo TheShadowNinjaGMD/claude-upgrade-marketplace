@@ -1,0 +1,8 @@
+{
+  "name": "competition-relay-coercion-chain",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for forced-auth coercion, relay chains, target selection, NTLM or related acceptance paths, and coercion-to-privilege transitions. Use when the",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

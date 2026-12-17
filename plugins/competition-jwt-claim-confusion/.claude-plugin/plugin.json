@@ -1,0 +1,8 @@
+{
+  "name": "competition-jwt-claim-confusion",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for JWT, JWS, and JWE validation paths, header parsing, key selection, claim acceptance, audience and issuer checks, role derivation, and token",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

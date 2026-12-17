@@ -1,0 +1,8 @@
+{
+  "name": "webgl-laser",
+  "version": "1.0.0",
+  "description": "Create a fixed full-screen WebGL laser background effect with a thin white-hot vertical core, restrained brand-colored halo, and soft smoky fog around the beam. Use only for laser background effects, not full page layout",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

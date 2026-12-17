@@ -1,0 +1,8 @@
+{
+  "name": "email-sequence",
+  "version": "1.0.0",
+  "description": "Design and draft multi-email sequences with full copy, timing, branching logic, exit conditions, and performance benchmarks. Use when building onboarding, lead nurture, re-engagement, win-back, or product launch flows, w",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "site-3d-game-structures",
+  "version": "1.0.0",
+  "description": "Build placeable houses, castles, walls and bridges for a 3D game. Use for a modular building kit, terrain fitting, upgrades or a structure whose visual footprint needs to match its walkable space.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

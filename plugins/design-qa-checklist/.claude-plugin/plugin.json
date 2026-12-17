@@ -1,0 +1,8 @@
+{
+  "name": "design-qa-checklist",
+  "version": "1.0.0",
+  "description": "Build a QA checklist for verifying that a build matches the design. Use at implementation review. For the spec engineers build from, use `handoff-spec`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

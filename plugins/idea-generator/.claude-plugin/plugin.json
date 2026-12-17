@@ -1,0 +1,8 @@
+{
+  "name": "idea-generator",
+  "version": "1.0.0",
+  "description": "Brainstorm and rank iOS/macOS app ideas tailored to developer skills. Use when user says \"what should I build\", \"give me app ideas\", \"I don't know what to build\", \"brainstorm app ideas\", or \"help me find an app idea\".",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "design-rationale",
+  "version": "1.0.0",
+  "description": "Write rationale connecting decisions to user needs, business goals, and principles. Use when a decision needs defending in writing. For a live conversation, use `design-negotiation`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

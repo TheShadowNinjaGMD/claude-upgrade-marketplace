@@ -1,0 +1,8 @@
+{
+  "name": "does-it-make-sense",
+  "version": "1.0.0",
+  "description": "Assess an existing build against its intended end goal. Explain actual behavior, trace user outcomes through implementation and downstream results, identify evidence-backed gaps, and recommend concrete refinements within",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

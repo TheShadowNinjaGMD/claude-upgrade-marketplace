@@ -1,0 +1,8 @@
+{
+  "name": "cross-cultural-i18n-ux",
+  "version": "1.0.0",
+  "description": "Internationalization and localization: RTL layouts with CSS logical properties, CJK typography, text expansion, locale-aware formatting, cultural color semantics, and Hofstede's dimensions applied to interfaces. Use when",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

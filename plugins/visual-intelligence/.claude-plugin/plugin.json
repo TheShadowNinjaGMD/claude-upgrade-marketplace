@@ -1,0 +1,8 @@
+{
+  "name": "visual-intelligence",
+  "version": "1.0.0",
+  "description": "Integrate your app with iOS Visual Intelligence for camera-based search and object recognition. Use when adding visual search capabilities.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "pixel-game-shaders",
+  "version": "1.0.0",
+  "description": "Build a WebGL2 post-processing chain for 2D canvas games and pixel-art UIs: shockwave ripples from a hit or a menu choice (with a ripple history so rings overlap), lens bends around spells, chromatic aberration (resting ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

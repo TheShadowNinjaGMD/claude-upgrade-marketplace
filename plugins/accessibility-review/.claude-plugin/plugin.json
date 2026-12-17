@@ -1,0 +1,8 @@
+{
+  "name": "accessibility-review",
+  "version": "1.0.0",
+  "description": "Run a WCAG 2.1 AA accessibility audit on a design or page. Trigger with \"audit accessibility\", \"check a11y\", \"is this accessible?\", or when reviewing a design for color contrast, keyboard navigation, touch target size, o",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "design-systems-architecture",
+  "version": "1.0.0",
+  "description": "Design system architecture: W3C design tokens, Style Dictionary pipelines, component library structure, theming, multi-brand token tiers, governance, versioning, and maturity models. Use when starting or scaling a design",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

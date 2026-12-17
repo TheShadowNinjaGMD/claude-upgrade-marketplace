@@ -1,0 +1,8 @@
+{
+  "name": "conversational-ux",
+  "version": "1.0.0",
+  "description": "Design voice and conversational interfaces \u2014 dialog flows, error recovery, and persona. Use when the interface speaks and listens rather than being tapped. For graphical input collection, use `form-design`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

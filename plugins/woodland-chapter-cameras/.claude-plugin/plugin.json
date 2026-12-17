@@ -1,0 +1,8 @@
+{
+  "name": "woodland-chapter-cameras",
+  "version": "1.0.0",
+  "description": "Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct scroll-driven camera poses.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

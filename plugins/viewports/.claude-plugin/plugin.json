@@ -1,0 +1,8 @@
+{
+  "name": "viewports",
+  "version": "1.0.0",
+  "description": "Keeps layouts usable from 375px to 1280px: no page overflow, collapsed chrome, profile touch targets, and tap-first actions. Use when building or reviewing any page, layout, chrome, sidebar, table, or overlay that render",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

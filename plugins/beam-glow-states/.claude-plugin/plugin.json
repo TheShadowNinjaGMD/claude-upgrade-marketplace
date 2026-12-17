@@ -1,0 +1,8 @@
+{
+  "name": "beam-glow-states",
+  "version": "1.0.0",
+  "description": "Create React loading, processing, selected, current, focus, and pressed states with the border-beam package's animated edge glow. Use when a card, button, input, tab, option, task panel, or agent surface needs a restrain",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

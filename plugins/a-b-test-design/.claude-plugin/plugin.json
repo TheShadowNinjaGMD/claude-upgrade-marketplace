@@ -1,0 +1,8 @@
+{
+  "name": "a-b-test-design",
+  "version": "1.0.0",
+  "description": "Design an A/B experiment \u2014 hypothesis, variants, primary metric, and sample size. Use when a change can be measured quantitatively at scale. For observing behaviour qualitatively, use `test-scenario`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

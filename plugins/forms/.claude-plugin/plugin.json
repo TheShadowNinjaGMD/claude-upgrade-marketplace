@@ -1,0 +1,8 @@
+{
+  "name": "forms",
+  "version": "1.0.0",
+  "description": "Blur-first validation, instant error clear, fewer fields, clickable submit. Use when building forms, inputs, wizards, or fixing validation UX.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

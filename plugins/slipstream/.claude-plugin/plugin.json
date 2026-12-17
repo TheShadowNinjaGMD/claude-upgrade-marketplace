@@ -1,0 +1,8 @@
+{
+  "name": "slipstream",
+  "version": "1.0.0",
+  "description": "Cut token burn in Claude Code, Codex or Cursor by shrinking per-call context, not output, without losing skills. Use when usage limits hit, sessions get long, or the user asks to save tokens or audit usage.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

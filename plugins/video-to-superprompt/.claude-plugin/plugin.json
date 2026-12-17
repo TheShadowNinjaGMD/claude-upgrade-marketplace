@@ -1,0 +1,8 @@
+{
+  "name": "video-to-superprompt",
+  "version": "1.0.0",
+  "description": "Turn a reference video into a super detailed recreation or inspiration prompt. Use when the user provides, mentions, uploads, links, or points to a video and asks to analyze the design, UI, animations, transitions, scrol",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

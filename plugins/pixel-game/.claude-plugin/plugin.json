@@ -1,0 +1,8 @@
+{
+  "name": "pixel-game",
+  "version": "1.0.0",
+  "description": "Build a 2D pixel-art action game in the browser that feels like a shipped indie: layered canvases on a snapped pixel grid, a fixed-step loop with hitstop, sprite strips cut from sheets, a souls-like player (run, jump, do",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

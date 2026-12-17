@@ -1,0 +1,8 @@
+{
+  "name": "critique-visual-hierarchy",
+  "version": "1.0.0",
+  "description": "Critique a rendered screen's hierarchy \u2014 entry point, eye flow, weight distribution, and emphasis. Use when attention lands in the wrong place. For establishing hierarchy in new work, use `visual-hierarchy` (ui-design).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

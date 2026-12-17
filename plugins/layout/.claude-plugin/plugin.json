@@ -1,0 +1,8 @@
+{
+  "name": "layout",
+  "version": "1.0.0",
+  "description": "SwiftUI layout beyond stacks \u2014 the Layout protocol (when custom layout beats GeometryReader), Grid vs lazy grids, custom containers with sections and container values, and lazy-stack/ScrollView performance rules (what br",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

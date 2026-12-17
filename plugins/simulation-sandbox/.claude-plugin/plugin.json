@@ -1,0 +1,8 @@
+{
+  "name": "simulation-sandbox",
+  "version": "1.0.0",
+  "description": "Generate runnable simulation sandboxes from rule systems or simulation ideas. Use when Codex needs to turn agent-based or system-dynamics rules such as crowd evacuation, virus spread, city traffic, price competition, eco",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

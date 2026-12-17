@@ -1,0 +1,8 @@
+{
+  "name": "validate-data",
+  "version": "1.0.0",
+  "description": "QA an analysis before sharing -- methodology, accuracy, and bias checks. Use when reviewing an analysis before a stakeholder presentation, spot-checking calculations and aggregation logic, verifying a SQL query's results",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ui-styling",
+  "version": "1.0.0",
+  "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

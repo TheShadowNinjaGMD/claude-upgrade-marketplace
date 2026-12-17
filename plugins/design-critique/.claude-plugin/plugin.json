@@ -1,0 +1,8 @@
+{
+  "name": "design-critique",
+  "version": "1.0.0",
+  "description": "Facilitate a structured team critique \u2014 framing, feedback rules, and actionable outcomes. Use when running a session with people in the room. For a solo expert review, use `heuristic-evaluation` (prototyping-testing).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

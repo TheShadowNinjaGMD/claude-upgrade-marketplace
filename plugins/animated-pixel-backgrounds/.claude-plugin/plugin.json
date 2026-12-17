@@ -1,0 +1,8 @@
+{
+  "name": "animated-pixel-backgrounds",
+  "version": "1.0.0",
+  "description": "Make a painted, pixel-art or procedural 2D background come alive: parallax depth with a slow camera drift, clouds moving behind architecture through a mask cut from the painting, ivy, chains and grass swaying from where ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

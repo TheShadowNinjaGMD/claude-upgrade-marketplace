@@ -1,0 +1,8 @@
+{
+  "name": "reduced-motion",
+  "version": "1.0.0",
+  "description": "Honors prefers-reduced-motion with instant or opacity-only fallbacks. Use when adding animation, transitions, parallax, autoplay, or accessibility motion work.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "law-of-proximity",
+  "version": "1.0.0",
+  "description": "Apply the Law of Proximity \u2014 spatial closeness groups elements more strongly than any other cue. Use when spacing alone must carry grouping. For grouping via containers use `law-of-common-region`; via shared appearance u",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

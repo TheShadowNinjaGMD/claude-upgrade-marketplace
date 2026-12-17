@@ -1,0 +1,8 @@
+{
+  "name": "accessibility",
+  "version": "1.0.0",
+  "description": "For what the end user sees \u2014 checks whether it can be read and used without a mouse (contrast, focus, keyboard reach, labels, text alternatives, target size, structure) against a standard. Use when asked whether a page m",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

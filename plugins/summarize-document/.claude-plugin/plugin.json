@@ -1,0 +1,8 @@
+{
+  "name": "summarize-document",
+  "version": "1.0.0",
+  "description": "Summarize a long document into an executive summary, key points, and role-specific implications. Use when the user says \"summarize this document\", \"give me the key points\", \"do I need to read this?\", or drops a long PDF,",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

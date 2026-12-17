@@ -1,0 +1,8 @@
+{
+  "name": "empathy-map",
+  "version": "1.0.0",
+  "description": "Build a Says, Thinks, Does, Feels map for one user or segment. Use when sharing user understanding quickly. For a composite archetype with goals and behaviours use `user-persona`; for cross-session themes use `affinity-d",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

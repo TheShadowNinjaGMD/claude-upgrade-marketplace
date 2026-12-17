@@ -1,0 +1,8 @@
+{
+  "name": "break-ui",
+  "version": "1.0.0",
+  "description": "Try to break a piece of UI by feeding it worst-case data \u2014 long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers \u2014 then render it b",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

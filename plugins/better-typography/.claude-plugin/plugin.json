@@ -1,0 +1,8 @@
+{
+  "name": "better-typography",
+  "version": "1.0.0",
+  "description": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

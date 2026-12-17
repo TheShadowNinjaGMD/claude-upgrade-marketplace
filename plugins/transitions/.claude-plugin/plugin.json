@@ -1,0 +1,8 @@
+{
+  "name": "transitions",
+  "version": "1.0.0",
+  "description": "Enter/exit patterns for overlays and lists without layout jump. Use when animating drawers, dialogs, popovers, route changes, or staggered lists.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

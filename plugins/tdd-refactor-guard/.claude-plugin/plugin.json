@@ -1,0 +1,8 @@
+{
+  "name": "tdd-refactor-guard",
+  "version": "1.0.0",
+  "description": "Pre-refactor safety checklist. Verifies test coverage exists before AI modifies existing code. Use before asking AI to refactor anything.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

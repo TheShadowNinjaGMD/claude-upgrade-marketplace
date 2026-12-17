@@ -1,0 +1,8 @@
+{
+  "name": "test-spec",
+  "version": "1.0.0",
+  "description": "Generates comprehensive test specification with unit tests, UI tests, accessibility testing, and beta testing plan. Creates TEST_SPEC.md from PRD and implementation specs. Use when creating QA strategy.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

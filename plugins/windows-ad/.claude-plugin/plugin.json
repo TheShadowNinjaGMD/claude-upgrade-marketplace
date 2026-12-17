@@ -1,0 +1,8 @@
+{
+  "name": "windows-ad",
+  "version": "1.0.0",
+  "description": "Use for authorized Active Directory and Windows identity attacks including Kerberos, AD CS, BloodHound paths, NTLM relay, and domain privilege escalation research.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

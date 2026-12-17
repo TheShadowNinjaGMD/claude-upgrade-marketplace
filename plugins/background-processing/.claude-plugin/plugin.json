@@ -1,0 +1,8 @@
+{
+  "name": "background-processing",
+  "version": "1.0.0",
+  "description": "Generates background processing infrastructure with BGTaskScheduler, background refresh, background downloads, and silent push handling. Use when user needs background tasks, periodic refresh, background URLSession downl",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

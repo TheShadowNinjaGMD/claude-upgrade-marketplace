@@ -1,0 +1,8 @@
+{
+  "name": "typography-scale",
+  "version": "1.0.0",
+  "description": "Create a modular type scale with size, weight, and line-height relationships. Use when establishing typographic structure. For line length only use `readable-measure`; for judging type on an existing screen use `critique",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

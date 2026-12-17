@@ -1,0 +1,8 @@
+{
+  "name": "agentic-ai-generative-ux",
+  "version": "1.0.0",
+  "description": "Design patterns for agentic AI: multi-agent orchestration UX, generative UI, RAG interfaces, LLM hallucination guardrails, confidence indicators, and trust calibration. Use when designing AI copilots or autonomous agents",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

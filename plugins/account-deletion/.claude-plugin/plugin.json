@@ -1,0 +1,8 @@
+{
+  "name": "account-deletion",
+  "version": "1.0.0",
+  "description": "Generates an Apple-compliant account deletion flow with multi-step confirmation UI, optional data export, configurable grace period, Keychain cleanup, and server-side deletion request. Use when user needs account deletio",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

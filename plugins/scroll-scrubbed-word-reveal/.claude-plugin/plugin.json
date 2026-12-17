@@ -1,0 +1,8 @@
+{
+  "name": "scroll-scrubbed-word-reveal",
+  "version": "1.0.0",
+  "description": "Reveal marked-up text word by word as scroll progress advances, while preserving semantic inline links, emphasis, responsive line wrapping, and reduced-motion readability. Use for headlines, quotes, manifestos, product s",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

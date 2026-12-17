@@ -1,0 +1,8 @@
+{
+  "name": "dark-mode-design",
+  "version": "1.0.0",
+  "description": "Adapt an existing palette to dark mode \u2014 surface elevation, contrast rebalancing, and desaturation rules. Use when you already have a light palette to translate. For building the base palette first, use `color-system`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

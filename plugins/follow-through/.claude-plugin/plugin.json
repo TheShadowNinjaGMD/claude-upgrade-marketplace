@@ -1,0 +1,8 @@
+{
+  "name": "follow-through",
+  "version": "1.0.0",
+  "description": "Stop coding agents losing unfinished work. Keeps every task the user gives on a task tree saved on disk, so unfinished work survives pivots, side requests, branching and context compaction. Use whenever a request has mor",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

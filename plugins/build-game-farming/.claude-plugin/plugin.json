@@ -1,0 +1,8 @@
+{
+  "name": "build-game-farming",
+  "version": "1.0.0",
+  "description": "Build or improve farming in a village builder or life simulation game. Use for crop selection, vegetable plots, rice paddies, orchards, watering, seasonal growth, worker assignments, partial harvests and pantry yields.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

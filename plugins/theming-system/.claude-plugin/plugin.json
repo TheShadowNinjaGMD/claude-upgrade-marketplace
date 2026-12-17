@@ -1,0 +1,8 @@
+{
+  "name": "theming-system",
+  "version": "1.0.0",
+  "description": "Design theming architecture \u2014 brand variants, dark mode, and high-contrast \u2014 mapped through token layers. Use when one system must serve multiple themes. For a single palette use `color-system` (ui-design); for dark mode",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

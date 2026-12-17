@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-generate-semantic-code",
+  "version": "1.0.0",
+  "description": "Generate semantic code files alongside primitives by passing a color system configuration to generate_code. Use when the user wants design tokens or code that includes both primitive shades and semantic layer (role/promi",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "interrupt-ui",
+  "version": "1.0.0",
+  "description": "Make every animation interruptible \u2014 interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

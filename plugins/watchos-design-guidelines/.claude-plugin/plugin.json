@@ -1,0 +1,8 @@
+{
+  "name": "watchos-design-guidelines",
+  "version": "1.0.0",
+  "description": "Apple Human Interface Guidelines for Apple Watch. Use when building watchOS apps, complications, or workout features. Triggers on tasks involving Watch UI, Digital Crown, glanceable interfaces, or wrist-based interaction",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

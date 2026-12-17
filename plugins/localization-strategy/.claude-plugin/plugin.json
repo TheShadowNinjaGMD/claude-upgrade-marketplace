@@ -1,0 +1,8 @@
+{
+  "name": "localization-strategy",
+  "version": "1.0.0",
+  "description": "Localization and internationalization strategy for iOS/macOS apps. Covers market prioritization, language tier recommendations, minimum viable localization levels, translation workflows, cultural adaptation, localized AS",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

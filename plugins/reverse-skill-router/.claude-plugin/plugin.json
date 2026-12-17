@@ -1,0 +1,8 @@
+{
+  "name": "reverse-skill-router",
+  "version": "1.0.0",
+  "description": "Use the reverse-skill repository from Codex for authorized reverse engineering, security analysis, CTF, and defensive testing tasks. Requires the reverse-skill repository to be available as the current workspace or an ex",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

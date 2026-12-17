@@ -1,0 +1,8 @@
+{
+  "name": "threejs-materials",
+  "version": "1.0.0",
+  "description": "Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared properties like blending and stencil, environment response, and the WebGPU node-material and TSL equiva",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

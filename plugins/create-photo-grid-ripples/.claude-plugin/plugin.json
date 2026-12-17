@@ -1,0 +1,8 @@
+{
+  "name": "create-photo-grid-ripples",
+  "version": "1.0.0",
+  "description": "Give a flat photograph a 3D appearance using a depth-warped triangular grid, hover highlights and a click or tap that scatters dots and refracts the photograph. Use for image interactions without a 3D model.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

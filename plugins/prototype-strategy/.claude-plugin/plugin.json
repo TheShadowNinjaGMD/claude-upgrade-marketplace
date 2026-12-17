@@ -1,0 +1,8 @@
+{
+  "name": "prototype-strategy",
+  "version": "1.0.0",
+  "description": "Choose prototype fidelity and method to match the design question and the decision at stake. Use before building a prototype. For what to test once it exists, use `test-scenario`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

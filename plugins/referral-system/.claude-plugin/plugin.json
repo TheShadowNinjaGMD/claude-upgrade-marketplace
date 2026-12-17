@@ -1,0 +1,8 @@
+{
+  "name": "referral-system",
+  "version": "1.0.0",
+  "description": "Generates referral/invite infrastructure with unique codes, deep link sharing, reward tracking, and fraud prevention. Use when user wants referral codes, invite friends flow, or viral growth mechanics.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

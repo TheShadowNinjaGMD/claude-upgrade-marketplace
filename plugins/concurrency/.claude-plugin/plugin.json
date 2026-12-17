@@ -1,0 +1,8 @@
+{
+  "name": "concurrency",
+  "version": "1.0.0",
+  "description": "Swift 6.2 concurrency updates including default MainActor inference, @concurrent for background work, isolated conformances, and approachable concurrency migration. Use when adopting Swift 6.2 concurrency features or fix",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

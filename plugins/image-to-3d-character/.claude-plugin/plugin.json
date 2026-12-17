@@ -1,0 +1,8 @@
+{
+  "name": "image-to-3d-character",
+  "version": "1.0.0",
+  "description": "Turn an approved character image into a consistent multiview reference, a textured Tripo master, and a grounded, rigged character with a verified idle for a Three.js game.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "radio-sdr",
+  "version": "1.0.0",
+  "description": "Use for authorized RF/SDR security research including signal identification, replay feasibility study in shielded labs, and wireless protocol analysis outside classic Wi-Fi.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

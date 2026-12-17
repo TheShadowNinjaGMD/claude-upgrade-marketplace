@@ -1,0 +1,8 @@
+{
+  "name": "animatedwebs-handoff",
+  "version": "1.0.0",
+  "description": "Turn an AnimatedWebs template, with the user's brand already in it, into one complete prompt for another AI builder (Lovable, Bolt, v0, Cursor, Windsurf, Replit). Use when the user wants to build an AnimatedWebs design i",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

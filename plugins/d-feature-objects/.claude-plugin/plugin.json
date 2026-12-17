@@ -1,0 +1,8 @@
+{
+  "name": "d-feature-objects",
+  "version": "1.0.0",
+  "description": "Build a responsive feature grid with individual lit 3D objects that turn on hover and ease back into their composed poses. Use for product instruments, tools, or other small interactive illustrations inside HTML cards.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

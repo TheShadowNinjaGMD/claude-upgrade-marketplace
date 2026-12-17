@@ -1,0 +1,8 @@
+{
+  "name": "linux",
+  "version": "1.0.0",
+  "description": "Zoom Meeting SDK for Linux - C++ headless meeting bots with raw audio/video access, transcription, recording, and AI integration for server-side automation",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

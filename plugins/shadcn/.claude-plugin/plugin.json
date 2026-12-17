@@ -1,0 +1,8 @@
+{
+  "name": "shadcn",
+  "version": "1.0.0",
+  "description": "Manages shadcn components and projects \u2014 adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working with",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

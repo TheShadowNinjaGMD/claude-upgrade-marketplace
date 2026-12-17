@@ -1,0 +1,8 @@
+{
+  "name": "mobile-reverse",
+  "version": "1.0.0",
+  "description": "Use for authorized Android or iOS application reverse engineering and security testing, including APK or IPA analysis, runtime instrumentation, SSL pinning, and platform protection checks.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

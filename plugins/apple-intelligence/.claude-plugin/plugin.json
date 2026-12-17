@@ -1,0 +1,8 @@
+{
+  "name": "apple-intelligence",
+  "version": "1.0.0",
+  "description": "Apple Intelligence skills for on-device AI features including Foundation Models, Visual Intelligence, App Intents, and intelligent assistants. Use when implementing AI-powered features.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "signature-request",
+  "version": "1.0.0",
+  "description": "Prepare and route a document for e-signature \u2014 run a pre-signature checklist, configure signing order, and send for execution. Use when a contract is finalized and ready to sign, when verifying entity names, exhibits, an",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

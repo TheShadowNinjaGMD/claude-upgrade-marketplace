@@ -1,0 +1,8 @@
+{
+  "name": "form-design",
+  "version": "1.0.0",
+  "description": "Design a form end to end \u2014 field order, grouping, validation, and completion. Use when the artifact is a form. For product-wide error strategy use `error-handling-ux`; for first-run signup use `onboarding-design`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

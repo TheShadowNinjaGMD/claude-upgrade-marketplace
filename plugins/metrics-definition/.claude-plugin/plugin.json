@@ -1,0 +1,8 @@
+{
+  "name": "metrics-definition",
+  "version": "1.0.0",
+  "description": "Define UX metrics and KPIs that connect design decisions to measurable outcomes. Use when choosing what to measure. For presenting the results afterwards, use `design-impact-reporting` (design-ops).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

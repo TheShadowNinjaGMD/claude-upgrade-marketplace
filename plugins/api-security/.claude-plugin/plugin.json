@@ -1,0 +1,8 @@
+{
+  "name": "api-security",
+  "version": "1.0.0",
+  "description": "Use for authorized security assessment of REST, GraphQL, WebSocket, or SOAP APIs, including discovery, authentication, authorization, rate-limit, and CI/CD testing.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "animate-ashwyrm-moves",
+  "version": "1.0.0",
+  "description": "Retarget, bake and audit the 25-action Ashwyrm or Ivory Knight motion library on another HumGen character in Blender. Use for reversed knees, sliding feet, stiff gait, drifting hand contacts, broken seated hips, sleep tr",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

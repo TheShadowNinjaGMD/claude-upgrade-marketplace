@@ -1,0 +1,8 @@
+{
+  "name": "implementation-guide",
+  "version": "1.0.0",
+  "description": "Generates detailed implementation guide with pseudo-code and step-by-step development instructions. Creates IMPLEMENTATION_GUIDE.md from PRD, Architecture, and UX specs. Use when creating development roadmap.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

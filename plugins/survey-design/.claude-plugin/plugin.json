@@ -1,0 +1,8 @@
+{
+  "name": "survey-design",
+  "version": "1.0.0",
+  "description": "Design unbiased survey instruments \u2014 question wording, scales, and sampling \u2014 to measure attitudes at scale. Use when you need quantitative breadth. For behavioural experiments, use `a-b-test-design` (prototyping-testing",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

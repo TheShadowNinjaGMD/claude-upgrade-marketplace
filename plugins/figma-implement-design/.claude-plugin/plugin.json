@@ -1,0 +1,8 @@
+{
+  "name": "figma-implement-design",
+  "version": "1.0.0",
+  "description": "Translates Figma designs into production-ready application code with 1:1 visual fidelity. Use when implementing UI code from Figma files, when user mentions \"implement design\", \"generate code\", \"implement component\", pro",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

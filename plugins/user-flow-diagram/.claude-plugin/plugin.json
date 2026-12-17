@@ -1,0 +1,8 @@
+{
+  "name": "user-flow-diagram",
+  "version": "1.0.0",
+  "description": "Diagram screen-level paths, decision points, and branch logic. Use when specifying how a feature is traversed. For the emotional end-to-end arc, use `journey-map` (design-research).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

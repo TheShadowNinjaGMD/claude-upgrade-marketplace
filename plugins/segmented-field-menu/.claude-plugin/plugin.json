@@ -1,0 +1,8 @@
+{
+  "name": "segmented-field-menu",
+  "version": "1.0.0",
+  "description": "Create an inset upper-right navigation dock with compact icon-and-label segments, a pale selected segment and a matching footer dock for an editorial landing page.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "brand-review",
+  "version": "1.0.0",
+  "description": "Review content against your brand voice, style guide, and messaging pillars, flagging deviations by severity with specific before/after fixes. Use when checking a draft before it ships, when auditing copy for voice consi",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

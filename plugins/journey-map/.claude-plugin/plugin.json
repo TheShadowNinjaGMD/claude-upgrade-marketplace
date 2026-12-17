@@ -1,0 +1,8 @@
+{
+  "name": "journey-map",
+  "version": "1.0.0",
+  "description": "Map one persona's end-to-end experience with stages, touchpoints, emotions, and pain points. Use when improving an existing experience. For the multi-channel ecosystem use `experience-map` (ux-strategy); for screen-level",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

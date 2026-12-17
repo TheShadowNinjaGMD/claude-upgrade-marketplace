@@ -1,0 +1,8 @@
+{
+  "name": "shade-glass-button-press",
+  "version": "1.0.0",
+  "description": "Add fingertip-local press deformation and a refractive release wave to a glass button. Use for taps, held presses, rim shimmer, and synchronized icon or text response.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

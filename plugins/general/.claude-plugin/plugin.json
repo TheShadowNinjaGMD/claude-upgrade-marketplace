@@ -1,0 +1,8 @@
+{
+  "name": "general",
+  "version": "1.0.0",
+  "description": "Cross-product Zoom reference skill. Use after the workflow is clear when you need shared platform guidance, app-model comparisons, authentication context, scopes, marketplace considerations, or API-vs-MCP routing.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "release-review",
+  "version": "1.0.0",
+  "description": "Senior developer-level release review for macOS/iOS apps. Identifies security, privacy, UX, and distribution issues with actionable fixes. Use when preparing an app for release, want a critical review, or before App Stor",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

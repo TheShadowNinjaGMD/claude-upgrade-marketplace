@@ -1,0 +1,8 @@
+{
+  "name": "snapshot-test-setup",
+  "version": "1.0.0",
+  "description": "Set up SwiftUI visual regression testing with swift-snapshot-testing. Generates snapshot test boilerplate and CI configuration. Use for UI regression prevention.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

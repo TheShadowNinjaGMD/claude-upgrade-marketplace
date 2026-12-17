@@ -1,0 +1,8 @@
+{
+  "name": "text-editing",
+  "version": "1.0.0",
+  "description": "Styled text display and rich text editing in SwiftUI using Text, AttributedString, and TextEditor with formatting controls. Use when implementing rich text editing or styled text display.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

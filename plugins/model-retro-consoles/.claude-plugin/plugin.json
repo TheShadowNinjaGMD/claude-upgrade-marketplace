@@ -1,0 +1,8 @@
+{
+  "name": "model-retro-consoles",
+  "version": "1.0.0",
+  "description": "Model a display of vintage consoles, wired controllers and a beige CRT computer in Three.js. Use for close inspection of molded plastic, readable hardware labels and believable shelf contact.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

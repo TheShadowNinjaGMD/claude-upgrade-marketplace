@@ -1,0 +1,8 @@
+{
+  "name": "code-size",
+  "version": "1.0.0",
+  "description": "Enforce complexity and size limits on Swift code with SwiftLint threshold rules \u2014 cyclomatic complexity, function/type/file length, parameter count \u2014 adopted via a violations baseline so existing code never blocks. Use w",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

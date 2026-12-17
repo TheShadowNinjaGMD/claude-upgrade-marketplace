@@ -1,0 +1,8 @@
+{
+  "name": "summarize-interview",
+  "version": "1.0.0",
+  "description": "Turn one interview transcript into themes, supporting quotes, and action items. Use immediately after a session. For synthesising many sessions at once, use `affinity-diagram`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

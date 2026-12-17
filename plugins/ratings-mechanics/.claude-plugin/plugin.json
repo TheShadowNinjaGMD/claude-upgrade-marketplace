@@ -1,0 +1,8 @@
+{
+  "name": "ratings-mechanics",
+  "version": "1.0.0",
+  "description": "How App Store ratings actually behave \u2014 per-storefront isolation (your US stars show nowhere else), the never-reset rule, phased release + manual release as rating protection, and where prompting/replying fit. Use when p",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

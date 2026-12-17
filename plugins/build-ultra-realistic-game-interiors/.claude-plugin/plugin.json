@@ -1,0 +1,8 @@
+{
+  "name": "build-ultra-realistic-game-interiors",
+  "version": "1.0.0",
+  "description": "Build or refine photoreal, walkable first-person interiors in Three.js. Use for the worn cyberpunk look of Nocturne Hotel, for rooms that lose realism when the camera moves, or for a reference-matched 9/10 pass on room l",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

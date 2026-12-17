@@ -1,0 +1,8 @@
+{
+  "name": "compliance-check",
+  "version": "1.0.0",
+  "description": "Run a compliance check on a proposed action, product feature, or business initiative, surfacing applicable regulations, required approvals, and risk areas. Use when launching a feature that touches personal data, when ma",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "build-japanese-driving-towns",
+  "version": "1.0.0",
+  "description": "Build a driveable Japanese town in a 3D game. Use when laying out port streets, a shopping district, tram frontage or a hillside temple, or when a detailed street looks empty or unreadable from the car.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

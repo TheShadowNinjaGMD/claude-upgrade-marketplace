@@ -1,0 +1,8 @@
+{
+  "name": "verifying",
+  "version": "1.0.0",
+  "description": "For what the end user sees \u2014 checks written pages against their checklist and the rest of the project, and reports what differs. Use when UI has been written, before calling it done or opening a PR, also where no separat",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

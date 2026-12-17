@@ -1,0 +1,8 @@
+{
+  "name": "sumi-orchestrator",
+  "version": "1.0.0",
+  "description": "Routes any UX/UI request to the right Sumi skills in the right order, with stage gates and handoffs. Use when the user asks where to start, what comes next, what the process is, or wants a full design engagement run end ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

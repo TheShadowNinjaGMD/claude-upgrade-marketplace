@@ -1,0 +1,8 @@
+{
+  "name": "video-analysis",
+  "version": "1.0.0",
+  "description": "Analyze supplied videos or audio with timestamped visual and sound evidence, adaptive frame inspection, transcripts and explicit coverage limits. Use for summaries, scene breakdowns, design or motion studies, walkthrough",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

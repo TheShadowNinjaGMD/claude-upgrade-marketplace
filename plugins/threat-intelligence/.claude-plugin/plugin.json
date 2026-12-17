@@ -1,0 +1,8 @@
+{
+  "name": "threat-intelligence",
+  "version": "1.0.0",
+  "description": "Use for authorized OSINT and cyber threat intelligence that enriches IOCs, campaigns, impersonation, scams, or threat actors from public sources. Includes bounded X/Twitter search through Xquik, source preservation, corr",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

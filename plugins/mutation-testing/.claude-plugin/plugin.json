@@ -1,0 +1,8 @@
+{
+  "name": "mutation-testing",
+  "version": "1.0.0",
+  "description": "EXPERIMENTAL \u2014 mutation testing with muter to measure whether tests actually assert anything: mutants that survive reveal assertion-free coverage. Advisory report only, never a merge gate. Use on engine/logic targets whe",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

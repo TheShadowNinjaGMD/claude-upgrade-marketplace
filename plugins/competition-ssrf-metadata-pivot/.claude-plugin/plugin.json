@@ -1,0 +1,8 @@
+{
+  "name": "competition-ssrf-metadata-pivot",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for SSRF reachability, internal route probing, metadata-service access, credential pivoting, and token-to-accepted-privilege chains. Use when t",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

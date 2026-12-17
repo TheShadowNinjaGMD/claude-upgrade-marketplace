@@ -1,0 +1,8 @@
+{
+  "name": "scroll-scrubbed-object-handoff",
+  "version": "1.0.0",
+  "description": "Choreograph a reversible scroll handoff between layered illustrations, transforming a held object into multiple moving pieces that land in a second scene.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

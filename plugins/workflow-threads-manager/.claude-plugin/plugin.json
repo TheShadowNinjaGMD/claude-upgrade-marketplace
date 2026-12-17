@@ -1,0 +1,8 @@
+{
+  "name": "workflow-threads-manager",
+  "version": "1.0.0",
+  "description": "Oversee the other Claude threads (sessions) working on the same project. Check what each is doing, confirm finished work is merged to main, has its changelog entry with screenshots, and is live, archive threads that are ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

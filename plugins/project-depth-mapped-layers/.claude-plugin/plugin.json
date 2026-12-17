@@ -1,0 +1,8 @@
+{
+  "name": "project-depth-mapped-layers",
+  "version": "1.0.0",
+  "description": "Build a camera-projected 2.5D scene from a still and registered depth, normals, roughness and subject mattes. Use for image-to-Blender scenes with foreground subjects, occlusion, parallax and camera-matched material pass",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

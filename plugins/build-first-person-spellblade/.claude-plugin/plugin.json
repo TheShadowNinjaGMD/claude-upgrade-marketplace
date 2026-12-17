@@ -1,0 +1,8 @@
+{
+  "name": "build-first-person-spellblade",
+  "version": "1.0.0",
+  "description": "Build or repair first-person sword and spell controls in a Three.js game. Use for mouse look, camera-relative arms, a stable weapon grip, an off-hand cast, or a parry that connects on the visible frame.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

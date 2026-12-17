@@ -1,0 +1,8 @@
+{
+  "name": "jobs-to-be-done",
+  "version": "1.0.0",
+  "description": "Map functional, emotional, and social jobs with outcome expectations. Use when reframing decisions around motivation rather than features. For who the user is, use `user-persona`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

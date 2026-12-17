@@ -1,0 +1,8 @@
+{
+  "name": "in-app-events",
+  "version": "1.0.0",
+  "description": "Generates In-App Event metadata templates for App Store Connect \u2014 event names, descriptions, badge types, image specs, and deep link configuration. Use when creating events for App Store visibility, engagement campaigns,",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

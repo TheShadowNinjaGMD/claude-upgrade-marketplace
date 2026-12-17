@@ -1,0 +1,8 @@
+{
+  "name": "live-activity-generator",
+  "version": "1.0.0",
+  "description": "Generate ActivityKit Live Activity infrastructure with Dynamic Island layouts, Lock Screen presentation, and push-to-update support. Use when adding Live Activities to an iOS app.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

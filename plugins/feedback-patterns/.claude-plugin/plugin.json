@@ -1,0 +1,8 @@
+{
+  "name": "feedback-patterns",
+  "version": "1.0.0",
+  "description": "Design confirmations, status updates, and notifications that tell users an action registered. Use when the system must acknowledge success or change. For waiting states use `loading-states`; for failures use `error-handl",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

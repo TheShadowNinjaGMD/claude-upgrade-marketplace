@@ -1,0 +1,8 @@
+{
+  "name": "app-intents",
+  "version": "1.0.0",
+  "description": "App Intents for Siri, Shortcuts, Spotlight, and Apple Intelligence integration including intent modes, interactive snippets, visual intelligence, and entity indexing. Use when implementing Siri integration, App Shortcuts",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

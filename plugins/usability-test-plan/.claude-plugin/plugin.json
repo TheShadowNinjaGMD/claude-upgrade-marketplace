@@ -1,0 +1,8 @@
+{
+  "name": "usability-test-plan",
+  "version": "1.0.0",
+  "description": "Design a usability study \u2014 research questions, methodology, participant criteria, metrics, and facilitation guide. Use when planning the study as a whole. For writing the task scenarios inside it, use `test-scenario` (pr",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

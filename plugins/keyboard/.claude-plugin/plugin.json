@@ -1,0 +1,8 @@
+{
+  "name": "keyboard",
+  "version": "1.0.0",
+  "description": "Full keyboard access, visible focus rings, and focus trap/restore for overlays. Use when building interactive UI, modals, shortcuts, or accessibility focus work.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

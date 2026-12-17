@@ -1,0 +1,8 @@
+{
+  "name": "implementing",
+  "version": "1.0.0",
+  "description": "For what the end user sees \u2014 builds each page from its checklist, one page per task. Use when writing or changing UI and a checklist or UI plan exists, whether executing that plan page by page, refactoring a set of pages",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "x-bookmark-quote-posts",
+  "version": "1.0.0",
+  "description": "Check a user's latest X/Twitter bookmarks and turn recent saved posts into source-backed quote-post drafts calibrated against the user's latest 100 authored posts. Use when asked to review X bookmarks, create quote posts",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

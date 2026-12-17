@@ -1,0 +1,8 @@
+{
+  "name": "competition-websocket-runtime",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for WebSocket and SSE handshakes, auth material, subscription state, realtime message schemas, reconnect behavior, and frame-driven runtime eff",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

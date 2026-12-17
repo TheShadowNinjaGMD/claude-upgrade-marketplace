@@ -1,0 +1,8 @@
+{
+  "name": "loading-states",
+  "version": "1.0.0",
+  "description": "Design waiting experiences \u2014 spinners, skeletons, optimistic updates, and progressive reveal. Use when content takes time to arrive. For the latency budget itself use `doherty-threshold`; for success confirmation use `fe",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

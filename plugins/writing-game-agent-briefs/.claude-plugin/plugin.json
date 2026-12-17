@@ -1,0 +1,8 @@
+{
+  "name": "writing-game-agent-briefs",
+  "version": "1.0.0",
+  "description": "Use when a game idea has been chosen and needs to be handed to coding agents (e.g. Unity via MCP, Godot, web) as a build spec, project brief, prototype plan, or task breakdown.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

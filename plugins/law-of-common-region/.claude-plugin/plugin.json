@@ -1,0 +1,8 @@
+{
+  "name": "law-of-common-region",
+  "version": "1.0.0",
+  "description": "Apply the Law of Common Region \u2014 a shared container, background, or border groups elements regardless of spacing. Use when grouping must survive a tight layout. For grouping by spacing alone, use `law-of-proximity`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

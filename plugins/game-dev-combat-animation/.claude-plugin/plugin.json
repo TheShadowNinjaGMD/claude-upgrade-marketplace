@@ -1,0 +1,8 @@
+{
+  "name": "game-dev-combat-animation",
+  "version": "1.0.0",
+  "description": "Build, fix and review character combat animations (melee strikes, bow shots, spell casts, skills, monster attacks, whole move sets) so they read like Diablo IV, Baldur's Gate 3 or Elden Ring and never stretch, lock, wrin",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

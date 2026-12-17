@@ -1,0 +1,8 @@
+{
+  "name": "ticket-triage",
+  "version": "1.0.0",
+  "description": "Triage and prioritize a support ticket or customer issue. Use when a new ticket comes in and needs categorization, assigning P1-P4 priority, deciding which team should handle it, or checking whether it's a duplicate or k",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

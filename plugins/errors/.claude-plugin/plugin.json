@@ -1,0 +1,8 @@
+{
+  "name": "errors",
+  "version": "1.0.0",
+  "description": "Writes error copy that never blames the user and always offers recovery. Use when writing errors, toasts, failure states, or support-facing messages.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "search-ux",
+  "version": "1.0.0",
+  "description": "Design search \u2014 query input, zero results, refinement, and result presentation. Use when users retrieve rather than browse. For browse structure, use `navigation-patterns`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

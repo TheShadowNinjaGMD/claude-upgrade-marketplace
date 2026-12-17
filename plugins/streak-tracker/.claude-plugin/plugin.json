@@ -1,0 +1,8 @@
+{
+  "name": "streak-tracker",
+  "version": "1.0.0",
+  "description": "Generates a streak tracking system with timezone-aware day boundaries, streak freeze protection, and streak-at-risk push notifications. Use when user wants daily/weekly engagement streaks, consecutive day tracking, or ha",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

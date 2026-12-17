@@ -1,0 +1,8 @@
+{
+  "name": "remotion-license",
+  "version": "1.0.0",
+  "description": "Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, and manage project members and invitations.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

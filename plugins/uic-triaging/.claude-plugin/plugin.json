@@ -1,0 +1,8 @@
+{
+  "name": "uic-triaging",
+  "version": "1.0.0",
+  "description": "Takes an issue that somebody other than the owner opened in this repository from its first reply to the release that closes it \u2014 what to read, its labels, what each comment says, and when it closes. Use when an issue fro",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

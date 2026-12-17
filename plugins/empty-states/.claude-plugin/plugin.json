@@ -1,0 +1,8 @@
+{
+  "name": "empty-states",
+  "version": "1.0.0",
+  "description": "Builds actionable empty and filtered-zero states with clear CTAs. Use when building empty views, onboarding zeros, or no-search-results screens.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-build-color-system",
+  "version": "1.0.0",
+  "description": "Define a semantic color system taxonomy and resolve bindings against a palette using get_color_system. Use when the user wants to map semantic token names (role, prominence, state\u2026) to primitive color shades. Produces a ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

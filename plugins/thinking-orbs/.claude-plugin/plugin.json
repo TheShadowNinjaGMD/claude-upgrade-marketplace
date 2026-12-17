@@ -1,0 +1,8 @@
+{
+  "name": "thinking-orbs",
+  "version": "1.0.0",
+  "description": "Add accessible animated AI loading and agent-status indicators with the React thinking-orbs library. Use when a chat, copilot, voice, search, generation, or tool-running interface needs a semantic working, searching, sol",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "affinity-diagram",
+  "version": "1.0.0",
+  "description": "Cluster many qualitative data points into themes and insight statements. Use when synthesising across multiple sessions or sources. For a single transcript use `summarize-interview`; for one segment's inner state use `em",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

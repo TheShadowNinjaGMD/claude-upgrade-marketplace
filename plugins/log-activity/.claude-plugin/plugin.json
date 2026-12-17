@@ -1,0 +1,8 @@
+{
+  "name": "log-activity",
+  "version": "1.0.0",
+  "description": "Log a call, meeting, or email exchange to the CRM after the fact as a completed activity on the right account, opportunity, and contact - drafted from your description or a transcript, shown with its sources and saved wh",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

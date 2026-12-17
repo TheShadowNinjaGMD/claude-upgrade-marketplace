@@ -1,0 +1,8 @@
+{
+  "name": "feedback-form",
+  "version": "1.0.0",
+  "description": "Generates an in-app feedback collection form with category selection, text input, optional screenshot attachment, device diagnostics, and support follow-up for low ratings. Never gates the App Store review prompt on in-a",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

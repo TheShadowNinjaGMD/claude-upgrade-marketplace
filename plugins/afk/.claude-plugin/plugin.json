@@ -1,0 +1,8 @@
+{
+  "name": "afk",
+  "version": "1.0.0",
+  "description": "Works through a project while you're away, finding improvements and new ideas, building the best of them on a local branch and leaving a report for when you're back.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

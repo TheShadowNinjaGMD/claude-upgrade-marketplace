@@ -1,0 +1,8 @@
+{
+  "name": "push-notifications",
+  "version": "1.0.0",
+  "description": "Generate push notification infrastructure with APNs registration, handling, and rich notifications. Use when adding push notifications, configuring APNs, notification categories/actions, or rich notifications with images",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "competition-windows-pivot",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for Kerberos, WinRM, SMB, RDP, Windows credential material, replayable tickets, delegation edges, and host-to-host pivot chains. Use when the u",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

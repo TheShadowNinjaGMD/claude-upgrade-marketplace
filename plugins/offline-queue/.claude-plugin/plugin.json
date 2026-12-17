@@ -1,0 +1,8 @@
+{
+  "name": "offline-queue",
+  "version": "1.0.0",
+  "description": "Generates an offline operation queue with persistence, automatic retry on connectivity, and conflict resolution. Use when user needs offline-first behavior, queued mutations, or pending operations that sync when back onl",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

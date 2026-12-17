@@ -1,0 +1,8 @@
+{
+  "name": "single-cell-rna-qc",
+  "version": "1.0.0",
+  "description": "Performs quality control on single-cell RNA-seq data (.h5ad or .h5 files) using scverse best practices with MAD-based filtering and comprehensive visualizations. Use when users request QC analysis, filtering low-quality ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

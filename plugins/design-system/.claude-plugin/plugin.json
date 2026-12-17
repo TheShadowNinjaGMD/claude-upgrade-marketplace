@@ -1,0 +1,8 @@
+{
+  "name": "design-system",
+  "version": "1.0.0",
+  "description": "Build-time design-system rules that keep an Apple app cheap to restyle \u2014 role-named tokens, text styles that carry case and tracking, shared components with a ContentStateView, small views, identifier-based UI tests, and",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

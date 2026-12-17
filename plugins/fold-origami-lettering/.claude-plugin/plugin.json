@@ -1,0 +1,8 @@
+{
+  "name": "fold-origami-lettering",
+  "version": "1.0.0",
+  "description": "Turn a supplied hero title into folded-paper lettering and animate selected facets around real creases. Use for a custom origami wordmark, a single accent fold, or a paper title that travels with a 3D emblem.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "app-clip",
+  "version": "1.0.0",
+  "description": "Generates App Clip targets with invocation URL handling, lightweight experiences, and full app upgrade prompts. Use when user wants NFC/QR/Safari banner invocation, instant app experiences, or App Clip Card setup.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

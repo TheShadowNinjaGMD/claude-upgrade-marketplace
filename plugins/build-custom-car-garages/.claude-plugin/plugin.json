@@ -1,0 +1,8 @@
+{
+  "name": "build-custom-car-garages",
+  "version": "1.0.0",
+  "description": "Build an in-game garage with real-time car customization. Use for per-car paint finishes, interchangeable wheels and fitted accessories, a lit vehicle preview, and saving the same build for driving.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

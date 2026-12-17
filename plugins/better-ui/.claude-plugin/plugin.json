@@ -1,0 +1,8 @@
+{
+  "name": "better-ui",
+  "version": "1.0.0",
+  "description": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

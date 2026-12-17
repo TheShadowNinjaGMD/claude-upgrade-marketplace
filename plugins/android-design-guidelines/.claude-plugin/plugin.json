@@ -1,0 +1,8 @@
+{
+  "name": "android-design-guidelines",
+  "version": "1.0.0",
+  "description": "Material Design 3 and Android platform guidelines. Use when building Android apps with Jetpack Compose or XML layouts, implementing Material You, navigation, or accessibility. Triggers on tasks involving Android UI, Comp",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

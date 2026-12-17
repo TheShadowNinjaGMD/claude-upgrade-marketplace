@@ -1,0 +1,8 @@
+{
+  "name": "d-modular-buildings",
+  "version": "1.0.0",
+  "description": "Model human-scale buildings for a real-time 3D environment. Use for believable streets, waterfront districts, modular facades, entrances and rooftops that need to work from a distant approach and a walk-up camera.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

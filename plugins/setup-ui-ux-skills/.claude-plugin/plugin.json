@@ -1,0 +1,8 @@
+{
+  "name": "setup-ui-ux-skills",
+  "version": "1.0.0",
+  "description": "Configure this repo for VectorLab UI/UX skills: aesthetic reference, banned anti-patterns, accessibility target, microcopy voice, and icon library. Run once before first use of the other UX skills.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

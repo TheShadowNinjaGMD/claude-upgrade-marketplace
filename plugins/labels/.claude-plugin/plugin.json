@@ -1,0 +1,8 @@
+{
+  "name": "labels",
+  "version": "1.0.0",
+  "description": "Requires visible labels on every input; placeholders only for format hints. Use when building form fields, fixing a11y labeling, or reviewing placeholders.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

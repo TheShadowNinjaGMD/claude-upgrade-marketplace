@@ -1,0 +1,8 @@
+{
+  "name": "dither-background",
+  "version": "1.0.0",
+  "description": "Create a dark monochrome procedural background with enlarged square pixels and visible Bayer-style ordered dithering. Use when a page needs an atmospheric near-black dither field, broad organic waves or cloud masses, and",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

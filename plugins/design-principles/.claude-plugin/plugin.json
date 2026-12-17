@@ -1,0 +1,8 @@
+{
+  "name": "design-principles",
+  "version": "1.0.0",
+  "description": "Define actionable principles that resolve trade-offs when the team disagrees. Use when the same decisions keep getting relitigated. For a single project's framing, use `design-brief`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

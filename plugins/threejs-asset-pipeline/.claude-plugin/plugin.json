@@ -1,0 +1,8 @@
+{
+  "name": "threejs-asset-pipeline",
+  "version": "1.0.0",
+  "description": "Shrinking glTF assets for three.js with gltf-transform: inspect, validate and optimize commands, Draco, meshopt and quantization, KTX2, WebP and AVIF textures, the loader setup each output needs, and gltfjsx for React. U",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

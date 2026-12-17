@@ -1,0 +1,8 @@
+{
+  "name": "ui-foundation-reuse",
+  "version": "1.0.0",
+  "description": "Reuse bundled ui-foundation effect code and scene helpers alongside Taste, Impeccable, img2threejs or the visualizer in compatible React projects. Works without a library download using the included local runtime archive",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

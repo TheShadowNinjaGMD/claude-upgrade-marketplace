@@ -1,0 +1,8 @@
+{
+  "name": "sf-symbols",
+  "version": "1.0.0",
+  "description": "SF Symbols end-to-end \u2014 choosing and configuring the 7,000+ system symbols (rendering modes, variable color/draw, gradients), authoring custom symbols that interpolate across weights, and the animation preset vocabulary.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

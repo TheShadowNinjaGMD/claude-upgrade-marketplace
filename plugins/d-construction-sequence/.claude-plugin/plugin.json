@@ -1,0 +1,8 @@
+{
+  "name": "d-construction-sequence",
+  "version": "1.0.0",
+  "description": "Animate existing Three.js architecture or equipment assembling from a structural wireframe into finished solids. Use for a replayable 3D build, fabrication sequence or staged reconstruction with rigid parts and synchroni",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

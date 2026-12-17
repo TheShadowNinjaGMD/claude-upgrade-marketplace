@@ -1,0 +1,8 @@
+{
+  "name": "fire-paper-loader",
+  "version": "1.0.0",
+  "description": "Build a burning-paper ring loader whose GLSL flame is drawn by a Worker on an OffscreenCanvas started from the head, so a main thread blocked by the page build cannot freeze it, with a progress count, an even-paced run i",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

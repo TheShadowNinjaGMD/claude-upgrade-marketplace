@@ -1,0 +1,8 @@
+{
+  "name": "motion-system",
+  "version": "1.0.0",
+  "description": "Define motion tokens \u2014 durations, easing vocabulary, and reduced-motion handling \u2014 for consistency product-wide. Use when standardising motion across a system. For crafting one specific animation, use `animation-principl",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

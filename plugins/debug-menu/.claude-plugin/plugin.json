@@ -1,0 +1,8 @@
+{
+  "name": "debug-menu",
+  "version": "1.0.0",
+  "description": "Generates a developer debug menu with feature flag toggles, environment switching, network log viewer, cache clearing, crash trigger, and diagnostic info export. Only included in DEBUG builds. Use when user wants a debug",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

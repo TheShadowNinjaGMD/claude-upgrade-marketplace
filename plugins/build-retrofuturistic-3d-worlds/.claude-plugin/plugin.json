@@ -1,0 +1,8 @@
+{
+  "name": "build-retrofuturistic-3d-worlds",
+  "version": "1.0.0",
+  "description": "Build a realistic retrofuturistic Three.js district from code, from reference and road layout to period architecture, wet materials, lighting, cockpit presentation and repeatable gameplay review.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

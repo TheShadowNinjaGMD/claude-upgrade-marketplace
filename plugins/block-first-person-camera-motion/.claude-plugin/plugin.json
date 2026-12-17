@@ -1,0 +1,8 @@
+{
+  "name": "block-first-person-camera-motion",
+  "version": "1.0.0",
+  "description": "Animate a first-person Three.js camera for motivated head turns, tabletop push-ins and precise landings. Use when the virtual camera drifts, floats or loses the action.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

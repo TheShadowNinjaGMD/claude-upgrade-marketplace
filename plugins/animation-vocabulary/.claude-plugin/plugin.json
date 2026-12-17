@@ -1,0 +1,8 @@
+{
+  "name": "animation-vocabulary",
+  "version": "1.0.0",
+  "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" \u2192 Pop in; \"the iOS rubber-band scroll\" \u2192 Rubber-banding). Use when t",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

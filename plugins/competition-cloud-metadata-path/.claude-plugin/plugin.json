@@ -1,0 +1,8 @@
+{
+  "name": "competition-cloud-metadata-path",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for cloud metadata services, instance identity, workload identity, link-local credential paths, role assumption, and metadata-to-privilege trus",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

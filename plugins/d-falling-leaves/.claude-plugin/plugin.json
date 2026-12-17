@@ -1,0 +1,8 @@
+{
+  "name": "d-falling-leaves",
+  "version": "1.0.0",
+  "description": "Build recognizable falling leaves in world space using instanced geometry, independent tumble, coupled sideways drift, shared wind, scene occlusion, and camera-aware recycling. Use for 3D autumn leaves or drifting foliag",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

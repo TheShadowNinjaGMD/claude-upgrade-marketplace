@@ -1,0 +1,8 @@
+{
+  "name": "architecture-patterns",
+  "version": "1.0.0",
+  "description": "Deep dive into software architecture for macOS. Covers SOLID principles, design patterns, and modular code organization. Use when designing app architecture or refactoring.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

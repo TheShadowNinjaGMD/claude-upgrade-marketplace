@@ -1,0 +1,8 @@
+{
+  "name": "app-extensions",
+  "version": "1.0.0",
+  "description": "Generates app extension infrastructure for Share Extensions, Action Extensions, Keyboard Extensions, and Safari Web Extensions with data sharing via App Groups. Use when user wants to add a share extension, action extens",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

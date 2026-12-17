@@ -1,0 +1,8 @@
+{
+  "name": "webgl-3d-object",
+  "version": "1.0.0",
+  "description": "Create a real 3D WebGL object with geometric mesh depth, physically based material, directional and ambient lighting, perspective camera, subtle rotation, and floating motion. Use when a page needs a faceted 3D hero obje",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

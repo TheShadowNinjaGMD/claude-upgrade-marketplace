@@ -1,0 +1,8 @@
+{
+  "name": "competition-lsass-ticket-material",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for LSASS-resident secrets, Windows logon sessions, Kerberos ticket caches, DPAPI-backed material, SSP artifacts, and replayable credential ext",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ambient-section-particles",
+  "version": "1.0.0",
+  "description": "Add a restrained particle atmosphere inside one section with configurable shapes, density, gravity, wind, sway, rotation, recycling or settling, pointer disturbance, visibility pausing, responsive limits, and reduced-mot",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

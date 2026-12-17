@@ -1,0 +1,8 @@
+{
+  "name": "accessibility-test-plan",
+  "version": "1.0.0",
+  "description": "Plan accessibility testing \u2014 assistive technologies, participant criteria, WCAG coverage, and session protocol. Use when scheduling testing with real AT users. Not for evaluating a design yourself \u2014 use `accessibility-au",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

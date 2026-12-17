@@ -1,0 +1,8 @@
+{
+  "name": "assistive-access",
+  "version": "1.0.0",
+  "description": "Assistive Access implementation for cognitive accessibility including simplified scenes, navigation icons, runtime detection, and design principles. Use when optimizing apps for Assistive Access mode.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

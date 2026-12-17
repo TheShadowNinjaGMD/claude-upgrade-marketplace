@@ -1,0 +1,8 @@
+{
+  "name": "surfaces",
+  "version": "1.0.0",
+  "description": "Routes tasks to inline edit, slide-over, or a page; requires named destructive confirmation and zero layout shift on single-field edits. Use when adding modals, drawers, dialogs, routes, inline rename, contenteditable ce",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

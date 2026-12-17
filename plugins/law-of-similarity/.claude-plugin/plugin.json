@@ -1,0 +1,8 @@
+{
+  "name": "law-of-similarity",
+  "version": "1.0.0",
+  "description": "Apply the Law of Similarity \u2014 shared colour, shape, or size signals that elements belong to one category. Use when signalling relationships across distance. For grouping by position, use `law-of-proximity`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

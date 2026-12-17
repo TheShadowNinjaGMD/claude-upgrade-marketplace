@@ -1,0 +1,8 @@
+{
+  "name": "swift",
+  "version": "1.0.0",
+  "description": "Swift language patterns and best practices including concurrency, performance, and modern idioms. Use for Swift language-level code review or architecture guidance.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

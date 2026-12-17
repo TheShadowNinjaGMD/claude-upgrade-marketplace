@@ -1,0 +1,8 @@
+{
+  "name": "deep-linking",
+  "version": "1.0.0",
+  "description": "Generate deep linking infrastructure with URL schemes, Universal Links, and App Intents for Siri/Shortcuts. Use when handling custom URL schemes, Universal Links/Associated Domains, or routing to specific content from ex",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

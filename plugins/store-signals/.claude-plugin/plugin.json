@@ -1,0 +1,8 @@
+{
+  "name": "store-signals",
+  "version": "1.0.0",
+  "description": "Close the post-launch loop \u2014 turn a live app's App Store signals (reviews, analytics, sales, crashes, listing conversion) into a metric-tagged backlog for the next version, AND verify whether last cycle's changes moved t",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-report-palette",
+  "version": "1.0.0",
+  "description": "Generate a shareable readability report for a palette \u2014 a self-contained HTML document listing every shade with its hex, its value in the palette's color space (OKLCH, LCH\u2026), WCAG 2.2 and APCA scores for light and dark t",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "shadow-elevation-density",
+  "version": "1.0.0",
+  "description": "Elevation, shadow, depth, and density systems: shadow scales, elevation hierarchy, glassmorphism, blur effects, border-radius systems, and compact, comfortable, and spacious density modes with production CSS. Use when su",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

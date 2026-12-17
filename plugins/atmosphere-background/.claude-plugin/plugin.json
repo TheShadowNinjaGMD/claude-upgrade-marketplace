@@ -1,0 +1,8 @@
+{
+  "name": "atmosphere-background",
+  "version": "1.0.0",
+  "description": "Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated luminous corner or lower-edge bloom.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

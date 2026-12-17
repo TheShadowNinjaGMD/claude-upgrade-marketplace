@@ -1,0 +1,8 @@
+{
+  "name": "flow-walkthrough",
+  "version": "1.0.0",
+  "description": "Verify UI *workflow* correctness that a task list, code review, and static screenshots miss. Drives end-to-end user flows in the Simulator via XCUITest with per-step screenshots, statically audits the navigation graph fo",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

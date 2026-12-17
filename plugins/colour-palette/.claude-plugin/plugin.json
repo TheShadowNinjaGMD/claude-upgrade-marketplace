@@ -1,0 +1,8 @@
+{
+  "name": "colour-palette",
+  "version": "1.0.0",
+  "description": "Applies 60-30-10 colour distribution and elevation via borders then soft shadows. Use when choosing surfaces, accents, borders, shadows, or dark-mode depth.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

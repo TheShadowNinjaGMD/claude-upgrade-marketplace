@@ -1,0 +1,8 @@
+{
+  "name": "animation-principles",
+  "version": "1.0.0",
+  "description": "Apply animation principles \u2014 easing, staging, follow-through \u2014 to one specific UI motion. Use when tuning how an animation feels. For product-wide duration and easing tokens use `motion-system` (design-systems); for a fu",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "accessibility-audit",
+  "version": "1.0.0",
+  "description": "Run a structured accessibility audit on an iOS/macOS app \u2014 automated XCUITest audits, Accessibility Inspector, manual VoiceOver/Dynamic Type passes, and App Store Accessibility Nutrition Label evaluation. Use before rele",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

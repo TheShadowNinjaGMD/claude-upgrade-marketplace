@@ -1,0 +1,8 @@
+{
+  "name": "concurrency-patterns",
+  "version": "1.0.0",
+  "description": "Swift concurrency patterns including Swift 6.2 approachable concurrency, structured concurrency, actors, continuations, and migration. Use when reviewing or building async code, fixing data race errors, or migrating to S",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

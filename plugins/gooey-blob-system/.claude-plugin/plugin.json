@@ -1,0 +1,8 @@
+{
+  "name": "gooey-blob-system",
+  "version": "1.0.0",
+  "description": "Create a gooey blob system using SVG filters where multiple shapes merge into a single fluid form. Use overlapping circles combined with a Gaussian blur and color matrix filter to produce a continuous, organic mass. The ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

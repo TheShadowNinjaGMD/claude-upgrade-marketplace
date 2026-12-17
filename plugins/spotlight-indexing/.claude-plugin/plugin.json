@@ -1,0 +1,8 @@
+{
+  "name": "spotlight-indexing",
+  "version": "1.0.0",
+  "description": "Generates Core Spotlight indexing infrastructure for making app content searchable via system Spotlight with rich attributes and deep link integration. Use when user wants to index content for Spotlight search, Siri sugg",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

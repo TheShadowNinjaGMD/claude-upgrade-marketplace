@@ -1,0 +1,8 @@
+{
+  "name": "codex-gpt-image-2-5-flare",
+  "version": "1.0.0",
+  "description": "Generate or edit artwork with built-in Codex image gen, especially transparent PNG ornaments, game sprites, emblems, and UI graphics. Use when the user requests GPT 2.5 Flare, /codex-gpt-image-2-5-flare, or this built-in",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

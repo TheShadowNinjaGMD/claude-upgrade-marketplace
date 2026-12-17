@@ -1,0 +1,8 @@
+{
+  "name": "readable-measure",
+  "version": "1.0.0",
+  "description": "Set line length and measure for comfortable reading across type sizes and breakpoints. Use when tuning body text. Covers measure only \u2014 for the full size and weight scale, use `typography-scale`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

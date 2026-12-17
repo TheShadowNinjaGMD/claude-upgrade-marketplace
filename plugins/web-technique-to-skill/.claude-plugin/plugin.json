@@ -1,0 +1,8 @@
+{
+  "name": "web-technique-to-skill",
+  "version": "1.0.0",
+  "description": "Turn a visual or interaction technique you already built into a reusable web-design skill, by isolating the one mechanism that makes it work while reproducing its approved reference exactly around that focus, and packagi",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

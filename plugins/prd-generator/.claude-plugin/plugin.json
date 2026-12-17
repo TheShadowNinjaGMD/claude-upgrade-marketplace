@@ -1,0 +1,8 @@
+{
+  "name": "prd-generator",
+  "version": "1.0.0",
+  "description": "Generates comprehensive Product Requirements Document from product plan. Creates PRD.md with features, user stories, acceptance criteria, and success metrics. Use when creating product requirements.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

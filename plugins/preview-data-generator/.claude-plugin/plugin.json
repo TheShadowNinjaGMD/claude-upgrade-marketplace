@@ -1,0 +1,8 @@
+{
+  "name": "preview-data-generator",
+  "version": "1.0.0",
+  "description": "Generate sample data and a multi-variant #Preview matrix for SwiftUI views \u2014 empty/loading/error/loaded states, light/dark, Dynamic Type, locales/RTL, and devices. Use when the user says \"add previews\", \"sample data for ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

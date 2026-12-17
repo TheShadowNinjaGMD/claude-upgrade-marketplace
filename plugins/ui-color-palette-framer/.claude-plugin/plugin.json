@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-framer",
+  "version": "1.0.0",
+  "description": "Entry point for UI Color Palette workflows targeting Framer. Use to choose between color style synchronization and visual document preview generation.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

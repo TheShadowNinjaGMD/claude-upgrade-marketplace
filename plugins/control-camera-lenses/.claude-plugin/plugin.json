@@ -1,0 +1,8 @@
+{
+  "name": "control-camera-lenses",
+  "version": "1.0.0",
+  "description": "Add photographic focal length, sensor fit, subject tracking and depth-aware shallow focus to a Three.js scene. Use for lens selectors, dolly and zoom shots, eye focus, and sharp deterministic film exports.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

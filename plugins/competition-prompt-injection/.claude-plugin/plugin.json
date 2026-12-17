@@ -1,0 +1,8 @@
+{
+  "name": "competition-prompt-injection",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for prompt-injection, retrieval poisoning, memory contamination, planner drift, MCP or tool-boundary abuse, and agent exfiltration challenges. ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

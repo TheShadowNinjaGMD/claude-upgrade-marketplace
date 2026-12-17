@@ -1,0 +1,8 @@
+{
+  "name": "ux-audit",
+  "version": "1.0.0",
+  "description": "Audits the current UI working set against every installed VectorLab UX skill. Use before finishing UI work, when the user asks for a UX audit, pre-flight, or taste audit, or when reviewing a screen for skill compliance.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

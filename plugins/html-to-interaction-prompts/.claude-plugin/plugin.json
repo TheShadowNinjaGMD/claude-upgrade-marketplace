@@ -1,0 +1,8 @@
+{
+  "name": "html-to-interaction-prompts",
+  "version": "1.0.0",
+  "description": "Convert a supplied HTML page or generated HTML reference into a screenshot-backed article containing multiple reusable interaction prompts. Use when the user provides an HTML file, exported page, generated-page.html, or ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

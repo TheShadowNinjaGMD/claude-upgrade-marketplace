@@ -1,0 +1,8 @@
+{
+  "name": "user-persona",
+  "version": "1.0.0",
+  "description": "Build research-grounded personas with goals, frustrations, and behavioural patterns. Use when decisions need a consistent user reference. For one session's emotional snapshot use `empathy-map`; for motivation framing use",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "design-system-adoption",
+  "version": "1.0.0",
+  "description": "Create adoption strategy and enablement materials to drive design system usage. Use when the system exists but teams ignore it. For contribution and versioning rules, use `design-system-governance` (design-systems).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

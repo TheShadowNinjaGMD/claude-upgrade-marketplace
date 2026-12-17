@@ -1,0 +1,8 @@
+{
+  "name": "version-control-strategy",
+  "version": "1.0.0",
+  "description": "Define version control for design files, components, and libraries \u2014 branching, naming, and release. Use when file history is chaotic. For design system contribution rules, use `design-system-governance` (design-systems)",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

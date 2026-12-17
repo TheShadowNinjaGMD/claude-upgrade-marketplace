@@ -1,0 +1,8 @@
+{
+  "name": "auth-flow",
+  "version": "1.0.0",
+  "description": "Generates authentication infrastructure with Sign in with Apple, biometrics, and Keychain storage. Use when user wants to add authentication, login, or Sign in with Apple.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

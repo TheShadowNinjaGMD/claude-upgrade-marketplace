@@ -1,0 +1,8 @@
+{
+  "name": "page-patterns",
+  "version": "1.0.0",
+  "description": "Names one locked page pattern (list, detail, form, dashboard, settings, board, calendar, split pane, analytics, inbox) before any new page is built. Use when creating a screen, route, layout, dashboard, settings page, li",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "build-wayfinder-hud",
+  "version": "1.0.0",
+  "description": "Design and implement a responsive fantasy game HUD with a compass minimap, character portrait and vitals, equipped skill icons and a transparent game logo. Use for Three.js gameplay overlays and their expanded maps.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

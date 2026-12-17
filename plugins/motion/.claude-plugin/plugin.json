@@ -1,0 +1,8 @@
+{
+  "name": "motion",
+  "version": "1.0.0",
+  "description": "Defines duration tokens, easing, and which properties may animate. Use when adding CSS transitions, keyframes, motion tokens, or reviewing decorative animation.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

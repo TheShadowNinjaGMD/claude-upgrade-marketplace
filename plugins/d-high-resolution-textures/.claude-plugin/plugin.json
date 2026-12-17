@@ -1,0 +1,8 @@
+{
+  "name": "d-high-resolution-textures",
+  "version": "1.0.0",
+  "description": "Build sharp, physically coherent high-resolution materials for 3D rendering with appropriate PBR maps, texel density, UV direction, mipmaps, anisotropic filtering, and progressive asset delivery. Use for detailed wood, s",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

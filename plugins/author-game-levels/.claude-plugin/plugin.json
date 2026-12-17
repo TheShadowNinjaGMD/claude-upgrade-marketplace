@@ -1,0 +1,8 @@
+{
+  "name": "author-game-levels",
+  "version": "1.0.0",
+  "description": "Author or revise readable, flat-world Three.js game levels. Use for movement and camera routes, collision and navigation, encounter zones, landmarks, objectives, pickups, motivated lighting, visibility, deterministic lev",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

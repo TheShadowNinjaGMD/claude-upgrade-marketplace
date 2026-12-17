@@ -1,0 +1,8 @@
+{
+  "name": "design-md",
+  "version": "1.0.0",
+  "description": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

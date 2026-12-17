@@ -1,0 +1,8 @@
+{
+  "name": "build-zoom-bot",
+  "version": "1.0.0",
+  "description": "Build a Zoom meeting bot, recorder, or real-time media workflow. Use when joining meetings programmatically, processing live media or transcripts, or combining Meeting SDK, RTMS, and backend services.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

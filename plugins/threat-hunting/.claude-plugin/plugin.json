@@ -1,0 +1,8 @@
+{
+  "name": "threat-hunting",
+  "version": "1.0.0",
+  "description": "Use for blue-team threat hunting, detection engineering with Sigma/YARA, SIEM query design, and incident detection validation.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

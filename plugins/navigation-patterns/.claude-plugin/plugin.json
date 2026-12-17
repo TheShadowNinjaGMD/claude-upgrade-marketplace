@@ -1,0 +1,8 @@
+{
+  "name": "navigation-patterns",
+  "version": "1.0.0",
+  "description": "SwiftUI navigation architecture patterns including NavigationStack, NavigationSplitView, TabView, programmatic navigation, and custom transitions. Use when reviewing or building navigation, fixing navigation bugs, or arc",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

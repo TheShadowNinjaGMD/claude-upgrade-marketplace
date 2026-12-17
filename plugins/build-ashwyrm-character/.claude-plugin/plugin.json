@@ -1,0 +1,8 @@
+{
+  "name": "build-ashwyrm-character",
+  "version": "1.0.0",
+  "description": "Build or repair an Ashwyrm-style modular fantasy character from approved art, separate Tripo meshes and a HumGen or Rigify bind. Use for Ashwyrm, Ivory Knight II, a new cast member sharing the same skeleton and movement ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

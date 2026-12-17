@@ -1,0 +1,8 @@
+{
+  "name": "team-chat",
+  "version": "1.0.0",
+  "description": "Reference skill for Zoom Team Chat. Use after routing to a chat workflow when building user-scoped messaging integrations, chatbot experiences, rich cards, buttons, slash commands, or chat webhooks.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

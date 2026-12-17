@@ -1,0 +1,8 @@
+{
+  "name": "hairline-adopt",
+  "version": "1.0.0",
+  "description": "Use when someone has an SVG (an icon, a logo, an illustration) and wants it as a Hairline figure, or runs /hairline-adopt with a file. Reads the drawing, rebuilds its object as an isometric line figure on the engine of @",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

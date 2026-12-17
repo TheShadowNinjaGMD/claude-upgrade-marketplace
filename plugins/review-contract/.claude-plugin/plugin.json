@@ -1,0 +1,8 @@
+{
+  "name": "review-contract",
+  "version": "1.0.0",
+  "description": "Review a contract against your organization's negotiation playbook \u2014 flag deviations, generate redlines, provide business impact analysis. Use when reviewing vendor or customer agreements, when you need clause-by-clause ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

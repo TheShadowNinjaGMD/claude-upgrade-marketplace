@@ -1,0 +1,8 @@
+{
+  "name": "localization-design",
+  "version": "1.0.0",
+  "description": "Design for multiple languages, writing directions, and cultural contexts \u2014 text expansion, RTL mirroring, and locale formats. Use when shipping beyond one locale. For the words themselves, use `ux-writing` (designer-tool",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

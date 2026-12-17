@@ -1,0 +1,8 @@
+{
+  "name": "falling-leaves",
+  "version": "1.0.0",
+  "description": "Build falling leaves that read as leaves, with each one tumbling on its own axis so it presents a face, thins to an edge, and opens out again, and with its sideways slip driven by that same tumble. Covers the 2-D canvas ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

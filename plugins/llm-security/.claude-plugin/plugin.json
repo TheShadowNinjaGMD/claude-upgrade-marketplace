@@ -1,0 +1,8 @@
+{
+  "name": "llm-security",
+  "version": "1.0.0",
+  "description": "Use for authorized security assessment of LLM applications and AI agents, including prompt injection, tool abuse, RAG exposure, memory poisoning, and model supply-chain risks.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

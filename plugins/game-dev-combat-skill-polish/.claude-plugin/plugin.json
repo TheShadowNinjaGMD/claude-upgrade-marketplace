@@ -1,0 +1,8 @@
+{
+  "name": "game-dev-combat-skill-polish",
+  "version": "1.0.0",
+  "description": "Score a game's combat skills and spells out of 10 with blind judges, then raise the weakest to a bar, for timing and readability (does a skill read as itself, does the blow land when it lands) and for art (detail, light,",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

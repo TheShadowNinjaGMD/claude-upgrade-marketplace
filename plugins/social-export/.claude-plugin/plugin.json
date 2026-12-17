@@ -1,0 +1,8 @@
+{
+  "name": "social-export",
+  "version": "1.0.0",
+  "description": "Generates infrastructure for exporting app content to social platforms (Instagram Stories, TikTok, Twitter/X) with platform-specific formatting, aspect ratios, and metadata. Use when user wants social media export, share",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

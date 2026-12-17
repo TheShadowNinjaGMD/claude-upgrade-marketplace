@@ -1,0 +1,8 @@
+{
+  "name": "marquee-loop",
+  "version": "1.0.0",
+  "description": "Apply seamless infinite marquee loops using duplicated items.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

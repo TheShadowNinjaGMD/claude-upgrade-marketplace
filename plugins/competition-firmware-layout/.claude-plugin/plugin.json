@@ -1,0 +1,8 @@
+{
+  "name": "competition-firmware-layout",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for firmware images, partition tables, boot chains, update packages, extracted filesystems, embedded configs, and device-facing trust boundarie",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

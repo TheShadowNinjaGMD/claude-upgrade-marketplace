@@ -1,0 +1,8 @@
+{
+  "name": "websockets",
+  "version": "1.0.0",
+  "description": "Reference skill for Zoom WebSockets. Use after routing to a low-latency event workflow when persistent connections, faster event delivery, or security constraints make WebSockets preferable to webhooks.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

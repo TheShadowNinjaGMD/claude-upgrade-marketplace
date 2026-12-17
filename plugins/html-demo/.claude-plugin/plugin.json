@@ -1,0 +1,8 @@
+{
+  "name": "html-demo",
+  "version": "1.0.0",
+  "description": "Show an app working on a web page by drawing it live in HTML instead of recording it. A Mac-style window plays the app step by step, and every frame is a pure function of one clock, View(t), drawn on a fixed 1200 \u00d7 750 s",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

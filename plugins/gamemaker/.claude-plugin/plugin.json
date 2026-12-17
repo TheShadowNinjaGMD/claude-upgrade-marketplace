@@ -1,0 +1,8 @@
+{
+  "name": "gamemaker",
+  "version": "1.0.0",
+  "description": "GameMaker Studio skill for GML scripting and 2D game patterns.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

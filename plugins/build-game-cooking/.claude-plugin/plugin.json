@@ -1,0 +1,8 @@
+{
+  "name": "build-game-cooking",
+  "version": "1.0.0",
+  "description": "Build a cooking system for a village builder, survival game or RPG. Use for campfires, hanging pots, ovens, recipes, ingredient costs, timed batches, serving food and temporary character bonuses.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

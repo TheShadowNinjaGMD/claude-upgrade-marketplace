@@ -1,0 +1,8 @@
+{
+  "name": "visionos-design-guidelines",
+  "version": "1.0.0",
+  "description": "Apple Human Interface Guidelines for Apple Vision Pro. Use when building spatial computing apps, implementing eye/hand input, or designing immersive experiences. Triggers on tasks involving visionOS, RealityKit, spatial ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

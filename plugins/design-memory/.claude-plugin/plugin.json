@@ -1,0 +1,8 @@
+{
+  "name": "design-memory",
+  "version": "1.0.0",
+  "description": "The .sumi/ design memory contract \u2014 which files exist, the canonical style.json schema, which command owns which subtree, read order, and merge rules. Use whenever a command reads or writes .sumi/, or when design decisio",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

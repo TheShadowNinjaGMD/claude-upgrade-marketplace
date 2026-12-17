@@ -1,0 +1,8 @@
+{
+  "name": "figma-designer",
+  "version": "1.0.0",
+  "description": "Design inside Figma the way this designer does: real variables, text styles, auto layout and components, on a fixed visual system (Tailwind type and radius scale, spacing tokens, two-layer color tokens, button and state ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

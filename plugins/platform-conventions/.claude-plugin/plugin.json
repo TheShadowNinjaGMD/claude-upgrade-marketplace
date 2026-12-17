@@ -1,0 +1,8 @@
+{
+  "name": "platform-conventions",
+  "version": "1.0.0",
+  "description": "Design to iOS and Android conventions \u2014 what each OS mandates, where they diverge, and when to unify. Use when shipping native apps. For breakpoint adaptation use `responsive-design`; for matching competitor patterns use",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

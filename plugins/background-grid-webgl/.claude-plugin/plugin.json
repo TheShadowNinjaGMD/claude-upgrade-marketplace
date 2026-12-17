@@ -1,0 +1,8 @@
+{
+  "name": "background-grid-webgl",
+  "version": "1.0.0",
+  "description": "Create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camera parallax.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

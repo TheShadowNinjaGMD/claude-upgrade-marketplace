@@ -1,0 +1,8 @@
+{
+  "name": "webhooks",
+  "version": "1.0.0",
+  "description": "Reference skill for Zoom webhooks. Use after routing to an event-driven workflow when implementing subscriptions, signature verification, delivery handling, retries, or event-type selection.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

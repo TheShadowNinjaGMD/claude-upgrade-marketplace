@@ -1,0 +1,8 @@
+{
+  "name": "horizontal-scroll-scenes",
+  "version": "1.0.0",
+  "description": "Build scene-by-scene chapters that advance left to right on one fixed stage while the user scrolls vertically, with native scroll as the only input. One pure function turns scrollY into scene, dwell and move, so forward,",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

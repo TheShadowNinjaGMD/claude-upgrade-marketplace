@@ -1,0 +1,8 @@
+{
+  "name": "d-ultra-realistic-water",
+  "version": "1.0.0",
+  "description": "Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum shaded per pixel from analytic derivatives, each wave faded at its own pixel footprint, plus Fresnel sky-cube and planar reflections, su",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

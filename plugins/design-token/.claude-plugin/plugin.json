@@ -1,0 +1,8 @@
+{
+  "name": "design-token",
+  "version": "1.0.0",
+  "description": "Define and organise tokens for colour, spacing, type, and elevation with naming and usage rules. Use when establishing the token layer. For auditing existing usage use `design-token-audit` (designer-toolkit); for multi-b",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

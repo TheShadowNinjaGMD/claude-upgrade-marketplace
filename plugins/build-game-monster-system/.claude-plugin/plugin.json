@@ -1,0 +1,8 @@
+{
+  "name": "build-game-monster-system",
+  "version": "1.0.0",
+  "description": "Build, integrate, audit, or refactor rigged monsters for Three.js and web action games. Use for monster asset contracts, procedural or imported creature rigs, semantic joints and sockets, hurtboxes and attack volumes, co",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

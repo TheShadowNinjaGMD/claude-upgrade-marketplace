@@ -1,0 +1,8 @@
+{
+  "name": "competition-web-runtime",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for CTF web, API, SSR, frontend, queue-backed app, and routing challenges. Use when the user asks to inspect a site or API, follow real browser",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "roi-attribution",
+  "version": "1.0.0",
+  "description": "Tie Common Room rep activity to Salesforce outcomes (opportunities, pipeline, closed won). Agrees the customer's definitions first (stages, opp types, amount, match rule, timing), then counts outcomes and attributes them",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

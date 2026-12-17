@@ -1,0 +1,8 @@
+{
+  "name": "build-mac-app-with-threejs",
+  "version": "1.0.0",
+  "description": "Build a native SwiftUI Mac app that hosts a three.js scene in a WKWebView, the way Andon (a Mac smart-home app that shows the whole home as a live 3D model) was built with Claude Code. Covers the Swift package layout (co",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "layout-grid",
+  "version": "1.0.0",
+  "description": "Define a responsive grid \u2014 columns, gutters, margins, and breakpoint behaviour. Use when establishing page structure. For the spacing scale inside components use `spacing-system`; for cross-device behaviour use `responsi",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

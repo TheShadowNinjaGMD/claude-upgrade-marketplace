@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-help",
+  "version": "1.0.0",
+  "description": "Display a quick-start guide and list all available commands. Use when the user wants to know what they can do, how to get started, or which command to use.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

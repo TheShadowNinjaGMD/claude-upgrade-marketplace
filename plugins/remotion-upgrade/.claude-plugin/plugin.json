@@ -1,0 +1,8 @@
+{
+  "name": "remotion-upgrade",
+  "version": "1.0.0",
+  "description": "Upgrade Remotion and related project dependencies on request",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

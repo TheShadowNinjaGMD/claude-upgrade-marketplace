@@ -1,0 +1,8 @@
+{
+  "name": "build-lens-raindrops",
+  "version": "1.0.0",
+  "description": "Add camera-space water drops, rain on glass and windshield beads that bend the live scene. Use for a rain-soaked driving camera, a wet intro lens, speed-responsive runoff or a performant WebGL refraction pass.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

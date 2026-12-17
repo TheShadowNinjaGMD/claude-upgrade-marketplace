@@ -1,0 +1,8 @@
+{
+  "name": "subscription-offers",
+  "version": "1.0.0",
+  "description": "Generates StoreKit 2 code for all subscription offer types \u2014 introductory, promotional, offer codes, and win-back. Includes eligibility checks, offer presentation, and the preferredSubscriptionOffer modifier. Use when ad",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

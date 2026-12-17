@@ -1,0 +1,8 @@
+{
+  "name": "attributed-string",
+  "version": "1.0.0",
+  "description": "AttributedString patterns for rich text formatting, alignment, selection, and SwiftUI integration. Use when working with styled text, text editing, or AttributedString APIs.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

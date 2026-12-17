@@ -1,0 +1,8 @@
+{
+  "name": "millers-law",
+  "version": "1.0.0",
+  "description": "Apply Miller's Law \u2014 chunk information into groups of about four to fit working memory. Use when grouping fields, menu items, or steps. For reducing the number of choices offered, use `hicks-law`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

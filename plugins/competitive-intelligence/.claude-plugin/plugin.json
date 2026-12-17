@@ -1,0 +1,8 @@
+{
+  "name": "competitive-intelligence",
+  "version": "1.0.0",
+  "description": "Competitive analysis two ways - the in-deal play against a named competitor, and win/loss patterns, competitor mentions, and battlecards across the book. Use when the user asks \"competitive intel\", \"research competitors\"",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

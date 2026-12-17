@@ -1,0 +1,8 @@
+{
+  "name": "error-handling-ux",
+  "version": "1.0.0",
+  "description": "Design error prevention, detection, and recovery across a product \u2014 message content, placement, and escape routes. Use when errors span multiple flows. For validation inside a single form, use `form-design`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

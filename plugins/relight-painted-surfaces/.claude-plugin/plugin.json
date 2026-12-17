@@ -1,0 +1,8 @@
+{
+  "name": "relight-painted-surfaces",
+  "version": "1.0.0",
+  "description": "Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness maps. Use for moving highlights on illustrated metal, skin, cloth, or paper while the painted silhouet",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

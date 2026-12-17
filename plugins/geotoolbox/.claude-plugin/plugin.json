@@ -1,0 +1,8 @@
+{
+  "name": "geotoolbox",
+  "version": "1.0.0",
+  "description": "GeoToolbox PlaceDescriptor patterns with MapKit integration for location representation, geocoding, and multi-service place identifiers. Use when working with place descriptors, geocoding, or cross-service location data.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

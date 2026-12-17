@@ -1,0 +1,8 @@
+{
+  "name": "publish-project-to-github",
+  "version": "1.0.0",
+  "description": "Package a finished local project into an intentional GitHub repository, create a strong README and visual preview, push it safely, configure a public GitHub Pages URL when the project is compatible, and verify the deploy",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

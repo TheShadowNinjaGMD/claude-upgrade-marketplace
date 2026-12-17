@@ -1,0 +1,8 @@
+{
+  "name": "supply-chain-security",
+  "version": "1.0.0",
+  "description": "Use for software supply-chain security assessment covering SBOM, SCA, CI/CD pipelines, container images, build integrity, dependency provenance, and vulnerability reachability.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

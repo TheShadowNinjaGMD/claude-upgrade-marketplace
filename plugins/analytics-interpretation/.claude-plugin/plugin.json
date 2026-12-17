@@ -1,0 +1,8 @@
+{
+  "name": "analytics-interpretation",
+  "version": "1.0.0",
+  "description": "Interpret app metrics and make data-driven decisions. Covers DAU/MAU, retention, LTV, ARPU, App Store Connect analytics, AARRR funnel analysis, cohort analysis, and diagnostic decision trees. Use when user wants to under",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

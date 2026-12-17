@@ -1,0 +1,8 @@
+{
+  "name": "design-review-process",
+  "version": "1.0.0",
+  "description": "Establish review gates \u2014 criteria, checkpoints, and approval flow. Use when work ships without consistent review. For running one individual session, use `design-critique`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

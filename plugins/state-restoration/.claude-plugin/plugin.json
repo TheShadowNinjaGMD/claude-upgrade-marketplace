@@ -1,0 +1,8 @@
+{
+  "name": "state-restoration",
+  "version": "1.0.0",
+  "description": "Generates state preservation and restoration infrastructure for navigation paths, tab selection, scroll positions, and form data across app launches and background termination. Use when user wants to save/restore app sta",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

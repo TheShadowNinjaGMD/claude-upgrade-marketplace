@@ -1,0 +1,8 @@
+{
+  "name": "liquid-metal-border",
+  "version": "1.0.0",
+  "description": "Add and tune animated liquid-metal WebGL borders with the React `metal-fx` package. Use when buttons, icon controls, chips, tabs, cards, or selected surfaces need a metallic active, selected, hover, focus, or premium bor",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

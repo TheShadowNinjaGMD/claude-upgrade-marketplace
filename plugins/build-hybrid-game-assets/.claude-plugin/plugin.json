@@ -1,0 +1,8 @@
+{
+  "name": "build-hybrid-game-assets",
+  "version": "1.0.0",
+  "description": "Plan, create, integrate, or audit a hybrid asset pipeline for a Three.js or web game. Use when choosing among imported meshes, procedural 3D geometry, AI-generated reference art, 2D UI media, sprites, VFX, and performanc",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

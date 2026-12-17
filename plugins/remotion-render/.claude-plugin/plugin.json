@@ -1,0 +1,8 @@
+{
+  "name": "remotion-render",
+  "version": "1.0.0",
+  "description": "Export a Remotion video, still image, or editable OpenTimelineIO timeline",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

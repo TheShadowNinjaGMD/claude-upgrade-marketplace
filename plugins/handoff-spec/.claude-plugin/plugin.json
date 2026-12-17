@@ -1,0 +1,8 @@
+{
+  "name": "handoff-spec",
+  "version": "1.0.0",
+  "description": "Write the implementation handoff \u2014 measurements, behaviours, assets, states, and edge cases. Use when engineering picks up the work. For verifying the result afterwards use `design-qa-checklist`; for reusable library com",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

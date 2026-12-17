@@ -1,0 +1,8 @@
+{
+  "name": "stitched-full-page-capture",
+  "version": "1.0.0",
+  "description": "Capture or repair reliable full-page screenshots for lazy-loaded, scroll-animated, Framer, WebGL/canvas, or reveal-heavy web pages. Use when full-page screenshots are blank, gray, white, sparse, show a tiny content strip",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

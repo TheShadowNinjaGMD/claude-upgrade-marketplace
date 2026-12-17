@@ -1,0 +1,8 @@
+{
+  "name": "ui-color-palette-sketch",
+  "version": "1.0.0",
+  "description": "Entry point for UI Color Palette workflows targeting Sketch. Use to choose between swatches, shared styles, and document preview generation.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

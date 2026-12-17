@@ -1,0 +1,8 @@
+{
+  "name": "defaults",
+  "version": "1.0.0",
+  "description": "Intelligent defaults and draft persistence so users avoid blank busywork. Use when designing forms, dropdowns, preferences, or saving draft state across routes.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

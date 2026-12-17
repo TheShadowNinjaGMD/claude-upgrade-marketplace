@@ -1,0 +1,8 @@
+{
+  "name": "ot-ics",
+  "version": "1.0.0",
+  "description": "Use for authorized OT/ICS security assessment covering Purdue model zoning, PLC/SCADA exposure, industrial protocol discovery, and safe passive-first evaluation.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

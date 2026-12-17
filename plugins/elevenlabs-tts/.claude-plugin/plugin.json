@@ -1,0 +1,8 @@
+{
+  "name": "elevenlabs-tts",
+  "version": "1.0.0",
+  "description": "Generate ElevenLabs text-to-speech audio from scripts or inline text using local voice profiles. Use when the user asks for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio, or voice generation; load v",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

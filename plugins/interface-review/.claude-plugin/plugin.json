@@ -1,0 +1,8 @@
+{
+  "name": "interface-review",
+  "version": "1.0.0",
+  "description": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

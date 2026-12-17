@@ -1,0 +1,8 @@
+{
+  "name": "financial-statements",
+  "version": "1.0.0",
+  "description": "Generate financial statements (income statement, balance sheet, cash flow) with period-over-period comparison and variance analysis. Use when preparing a monthly or quarterly P&L, closing the books and need to flag mater",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

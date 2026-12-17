@@ -1,0 +1,8 @@
+{
+  "name": "competition-ios-runtime",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for IPA runtime analysis, Frida hooks, Objective-C or Swift method tracing, Keychain inspection, SSL pinning bypass, URL scheme handling, and i",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

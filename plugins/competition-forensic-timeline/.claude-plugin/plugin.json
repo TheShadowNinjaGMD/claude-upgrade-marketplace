@@ -1,0 +1,8 @@
+{
+  "name": "competition-forensic-timeline",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for DFIR chronology, cross-artifact correlation, persistence chains, and incident timeline reconstruction. Use when the user asks to build a fo",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

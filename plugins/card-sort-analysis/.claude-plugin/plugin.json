@@ -1,0 +1,8 @@
+{
+  "name": "card-sort-analysis",
+  "version": "1.0.0",
+  "description": "Analyse open or closed card sort results into a proposed grouping and label set. Use after running a sort study. For turning that evidence into a full structure, use `information-architecture` (ux-strategy).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

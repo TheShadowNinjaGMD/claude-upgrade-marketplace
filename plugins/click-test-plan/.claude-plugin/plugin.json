@@ -1,0 +1,8 @@
+{
+  "name": "click-test-plan",
+  "version": "1.0.0",
+  "description": "Design first-click and click tests for findability and navigation. Use when testing whether people can locate something. For full task-based observation, use `test-scenario`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

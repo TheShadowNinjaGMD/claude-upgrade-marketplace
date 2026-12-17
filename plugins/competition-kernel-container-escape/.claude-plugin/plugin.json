@@ -1,0 +1,8 @@
+{
+  "name": "competition-kernel-container-escape",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for kernel attack surface, namespace and cgroup boundaries, container isolation assumptions, syscall paths, and escape primitive verification. ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

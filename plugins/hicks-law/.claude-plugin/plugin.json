@@ -1,0 +1,8 @@
+{
+  "name": "hicks-law",
+  "version": "1.0.0",
+  "description": "Apply Hick's Law \u2014 decision time grows with the number of simultaneous choices. Use when a screen offers too many options at once. For how many items survive in memory afterwards, use `millers-law`.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

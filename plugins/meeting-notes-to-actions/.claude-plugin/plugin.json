@@ -1,0 +1,8 @@
+{
+  "name": "meeting-notes-to-actions",
+  "version": "1.0.0",
+  "description": "Turn raw meeting notes into a shareable summary, an action-item table with owners and deadlines, and follow-up email drafts. Use when the user says \"process my meeting notes\", \"extract action items\", \"who owns what from ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

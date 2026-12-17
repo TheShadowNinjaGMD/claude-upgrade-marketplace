@@ -1,0 +1,8 @@
+{
+  "name": "policy-lookup",
+  "version": "1.0.0",
+  "description": "Find and explain company policies in plain language. Trigger with \"what's our PTO policy\", \"can I work remotely from another country\", \"how do expenses work\", or any plain-language question about benefits, travel, leave,",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

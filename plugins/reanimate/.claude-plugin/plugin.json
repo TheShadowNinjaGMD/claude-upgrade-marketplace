@@ -1,0 +1,8 @@
+{
+  "name": "reanimate",
+  "version": "1.0.0",
+  "description": "Clone a section, widget, page or animation from any reference (a live website URL, a screen recording, an mp4/mov/webm, a gif, a Lottie file, a prototype export) frame by frame into the user's own codebase, then record t",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

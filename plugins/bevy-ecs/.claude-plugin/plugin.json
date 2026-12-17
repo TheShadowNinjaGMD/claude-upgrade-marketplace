@@ -1,0 +1,8 @@
+{
+  "name": "bevy-ecs",
+  "version": "1.0.0",
+  "description": "Upgrade skill module for bevy-ecs",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

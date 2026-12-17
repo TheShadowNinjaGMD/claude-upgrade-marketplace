@@ -1,0 +1,8 @@
+{
+  "name": "uic-writing",
+  "version": "1.0.0",
+  "description": "Writes and edits this plugin's skills and documents to Anthropic's skill authoring practices, then finds and fixes the stale references and contradictions the edit left. Use when changing a skill, the session text, USING",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "competition-runtime-routing",
+  "version": "1.0.0",
+  "description": "Internal downstream skill for ctf-sandbox-orchestrator. CTF-sandbox workflow for reverse proxies, Host headers, forwarded headers, vhost routing, websocket upgrades, path-prefix rewriting, base-URL derivation, and multi-",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

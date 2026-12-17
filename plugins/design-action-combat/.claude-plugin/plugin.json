@@ -1,0 +1,8 @@
+{
+  "name": "design-action-combat",
+  "version": "1.0.0",
+  "description": "Design, implement, tune, or test readable tactical action combat for web games. Use for attack timing, guard and dodge windows, hit contact, posture, lock-on, weapons, boss phases, combat feedback, and deterministic comb",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

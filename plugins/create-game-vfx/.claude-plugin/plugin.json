@@ -1,0 +1,8 @@
+{
+  "name": "create-game-vfx",
+  "version": "1.0.0",
+  "description": "Create readable, performance-safe Three.js game visual effects. Use for attacks, impacts, damage feedback, status effects, spell trails, particles, shaders, telegraphs, quality tiers, and reduced-motion alternatives.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "build-readable-3d-books",
+  "version": "1.0.0",
+  "description": "Build an interactive bookshelf in a 3D scene. Use when a visitor should be able to lift a physical book, read illustrated spreads, turn leaves, switch volumes and return it to the shelf.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

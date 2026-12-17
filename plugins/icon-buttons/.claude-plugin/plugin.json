@@ -1,0 +1,8 @@
+{
+  "name": "icon-buttons",
+  "version": "1.0.0",
+  "description": "Collapses labeled toolbar controls to square icon buttons with required tooltips and shortcut kbd. Use when building toolbars, icon-only buttons, view toggles, export/filter/columns chrome, or reviewing icon button a11y.",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

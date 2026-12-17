@@ -1,0 +1,8 @@
+{
+  "name": "coverage-ratchet",
+  "version": "1.0.0",
+  "description": "Gate test coverage with a ratchet \u2014 a committed baseline that coverage may never drop below and only ever rises. Ships a coverage-gate script (xccov-based) plus an advisory CRAP report (complexity \u00d7 uncovered). Use when ",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

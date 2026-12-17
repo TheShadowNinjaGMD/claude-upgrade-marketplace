@@ -1,0 +1,8 @@
+{
+  "name": "illustration-style",
+  "version": "1.0.0",
+  "description": "Define an illustration style guide \u2014 visual language, colour usage, and application rules. Use when commissioning or standardising illustration. For icons, use `icon-system` (design-systems).",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}

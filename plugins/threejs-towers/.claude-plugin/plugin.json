@@ -1,0 +1,8 @@
+{
+  "name": "threejs-towers",
+  "version": "1.0.0",
+  "description": "Generate architecture procedurally in Three.js and film it assembling \u2014 a small geometry vocabulary that builds pagodas, castles, domes and spires from parameters instead of mesh files, hip roofs with flying eaves driven",
+  "author": {
+    "name": "TheShadowNinjaGMD"
+  }
+}
